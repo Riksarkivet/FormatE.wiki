@@ -1,5 +1,5 @@
 # Portable Document Format
-Förkortningen PDF åsyftar vanligtvis Adobe PDF.
+PDF åsyftar vanligtvis Adobe PDF.
 # PDF/A
 ISO 19005-1:2005 (PDF/A-1)
 ISO 19005-2:2005 (PDF/A-2)
