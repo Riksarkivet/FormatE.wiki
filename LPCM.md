@@ -1,1 +1,1 @@
-# Linear pulse-code modulation
+# Linear Pulse Code Modulation
