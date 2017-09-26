@@ -13,3 +13,7 @@ PDF åsyftar vanligtvis Adobe PDF.
 * [PDF/A-3]
 * [PDF/A-4]
 * [PDF/E-1]
+## Komponenter
+| version | format
+| --------| ------ 
+| 1.4     |  
