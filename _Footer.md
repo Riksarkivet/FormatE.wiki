@@ -2,3 +2,5 @@
 <a title="Riksarkivets webbzon" href="https://riksarkivet.se/">Riksarkivet</a>
 <br/>
 <a title="the Swedish National Archives' webzone" href="https://riksarkivet.se/startpage">The Swedish National Archives</a>
+<br/>
+<b>20170925++</b>
