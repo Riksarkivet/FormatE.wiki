@@ -1,4 +1,12 @@
 # Kodning
+## Artefakter
+* Se http://www.adamwilt.com/DV-FAQ-tech.html#ArtifactsDescribed
+> DV artifacts [Pix: Artifacts] come in three flavors: mosquito noise, quilting, and motion blocking. Other picture defects [Pix: Defects] encountered are dropouts and banding (a sign of tape damage or head clogging). ...
+
+För några exempel 
+* http://adamwilt.com/pix-artifacts.html
+* http://adamwilt.com/pix-defects.html
+* S.ä. http://ece.uwaterloo.ca/~z70wang/publications/HVEI14.pdf
 ## DCT
 DV tillämpar den förlustgivande komprimeringsformatet [DCT](../blob/master/dct.md). Det finns många algoritmer för att beräkna DCT, vilka antingen överväger precision mot beräkningshastighet eller tvärtom. Den s.k. "Blåa boken" (Blue Book) specificerar precisionen av algoritmen för DCT i syfte att maximera noggrannhet, men vid implementering av kodek är det möjligt att justera hastighet före precision; inte alla kodek som följer specifikationen.
 
