@@ -1,4 +1,14 @@
 # Kodning
+## DCT
+DV tillämpar den förlustgivande komprimeringsformatet [DCT](../blob/master/dct.md). Det finns många algoritmer för att beräkna DCT, vilka antingen överväger precision mot beräkningshastighet eller tvärtom. Den s.k. "Blåa boken" (Blue Book) specificerar precisionen av algoritmen för DCT i syfte att maximera noggrannhet, men vid implementering av kodek är det möjligt att justera hastighet före precision; inte alla kodek som följer specifikationen.
+
+I DV tillämpas DCT på varje video-bildruta (frame). Metoden benämns I-Frame, Iframe, Intraframe, eller Intra-frame prediction. Är bildrutan sammanvävd (interlaced) tillämpas DCT på båda två "fälten" (fields) som utgör bildrutan. Detta kan jämföras med MJPEG som liksom DV tillämpar DCT på varje bildruta, men efter att ha sammanslagit de två sammanvävda fälten. Ett problem är att fälten kan utgöras av väsentlig annorlunda data, särskild om bildrutan fångar rörelse, vilket resulterar i att tillämpningen av DCT blir ineffektivt. Skillnaden mellan fälten, även om inte sammanslagna, försvårar effektiv komprimering med DCT.
+
+För att effektivisera DCT vid variation av data mellan två fält i en bildruta inför DV en ny metod. Den ursprungliga metoden (8-8-DCT) tillämpar DCT på en 8x8 block. Den nya metoden spretar upp och lappar ihop fälten (deinterlace) som två självständiga 4x8 block. DCT tillämpas sedan på varje block (2-4-8-DCT). Specifikationen för DV beskriver hur en kodek kan gå tillväga för att identifiera om 8-8-DCT eller 2-4-8-DCT har tillämpats i syfte att tillämpa korrekt dekomprimering. Specifikationen för DV anger däremot inte hur en kodek ska gå tillväga för att välja att tillämpa 8-8-DCT eller 2-4-8-DCT. Algoritmer för att avgöra vilken metod som är mest effektivt för varje bildruta är proprietära och varierar mellan implementeringar av kodek.
+
+I DV kan varje bildruta ha 1350 kvantiseringsvärden (quantization values) jämfört med MJPEG som endast kan ha "1". Tillgängliga kvantiseringsvärden beräknas genom att bildrutan delas upp i 270 segment, vilka delas upp i 5 områden, s.k. "macroblock"; varje block kan tilldelas en egen kvantiseringsvärde. Det innebär att DV kan finjustera varje del av en bildruta jämfört med MJPEG med samma överföringshastighet.
+
+Det framgår inte av DV hur själva kvantiseringsvärdet ska beräknas. Algoritmer för att välja kvantiseringsvärde är komplexa, proprietära och varierar mellan implementerade kodek. Hur en kodek väljer kvantiseringsvärde kan bidra eller motverka uppkomsten av artefakter.
 ## Låst och olåst ljud
 Samplingsklockan för såväl låst som olåst digital ljud ska vara synkroniserad med samplingsklockan för video.
 
