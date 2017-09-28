@@ -1,4 +1,3 @@
-# Digital Video
 # Kodning
 ## YUV
 DV tillämpar färgrymden YUV med kroma subsampling 4:1:1 för NTSC (525/59.94) och 4:2:0 för PAL (625/50). Komprimering eller dekomprimering av data med en annan färgrymd kräver en konvertering.
