@@ -5,4 +5,4 @@
 <br/>
 <a title="the Swedish National Archives' webzone" href="https://riksarkivet.se/startpage">The Swedish National Archives</a>
 <br/>
-<b><a href="https://creativecommons.org/licenses/by-sa/4.0/" title="CC BY-SA 4.0">CC BY-SA 4.0</a> | 20170925++ UTKAST/DRAFT</b>
+<a href="https://creativecommons.org/licenses/by-sa/4.0/" title="CC BY-SA 4.0"><b>CC BY-SA 4.0</b></a> | 20170925++ <b>UTKAST/DRAFT</b>
