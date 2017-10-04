@@ -4,4 +4,4 @@
 
 | identifierare                  | exempel | problem
 | ----------------------------- | ------- | -------
-| [filändelse](ordbok) |
+| [filändelse](ordbok#filändelse) |
