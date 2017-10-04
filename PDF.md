@@ -1,3 +1,2 @@
-# Portable Document Format
 # Funktionalitet
 ...
