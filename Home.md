@@ -7,5 +7,5 @@ Vänligen ha i åtanke att wikin är ett pågående arbete, och för tillfället
 
 | format             | format
 | :----------------- | :-------------
-| tillämpningsområde | area of application
+| tillämpningsområde | scope of application
 | problem            | problem
