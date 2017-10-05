@@ -1,3 +1,3 @@
-| uttryck   | synonym | kontext           | engelska      | förhållande | exempel | historik | källa
-| --------- | ------- | ----------------- | ------------- | ----------- | ------- | -------- | -----
-| <a name="filändelse">filändelse</a> | filsuffix  | filsystem, datafil  | file extension | Alla tecken, vanligtvis efter den sista punkten (.) i namnet på en datafil. Filändelsen kan vara i ett specifikt format såsom "[8.3 filename](../blob/master/filename.md)". Notera att detta ej gäller "kataloger". Ett möjligt undantag är filnamn som endast består av en "ändelse". | `kanin.jpg`, `kanin.jpeg`, `kanin.image`, `katalog.d`, `.kanin` | | 
+| uttryck   | synonym | kontext           | engelska      | historik | källa
+| --------- | ------- | ----------------- | ------------- | -------- | -----
+| <a name="filändelse">filändelse</a> | filsuffix  | filsystem, datafil  | file extension |  | 
