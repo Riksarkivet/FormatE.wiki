@@ -1,4 +1,6 @@
 # datafil
+## namn
+Ett namn på en datafil, vanligtvis benämnd [filnamn](#filnamn), eller en [katalog](#katalognamn) är metadata om datafilen.
 ## filnamn
 ### filnamnändelse
 En filnamn kan anges endast med ändelse. En sådan namngivning är vanligt i operativsystem såsom Linux. I Windows försvåras en sådan namngivning genom den grafiska [användargränssnittet](gui), exempelvis "utforskaren". Windows tillåter emellertid sådana filnamn, vilka kan framställas genom [kommandotolksgränssnittet](cli). 
@@ -9,7 +11,7 @@ Alla tecken, vanligtvis efter den sista punkten (.) i namnet på en datafil. Fil
 
     kanin.jpg, kanin.jpeg, kanin.image
 ## katalog
-### katalognamnändelse
+### katalognamn
 En katalog är en särskild typ av datafil och har ingen "filändelse".
 
     katalog.d, .katalog
