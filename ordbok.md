@@ -1,3 +1,3 @@
-| uttryck   | synonym | kontext           | engelska      | historik | källa
-| --------- | ------- | ----------------- | ------------- | -------- | -----
-| <a name="filändelse">filändelse</a> | filsuffix  | filsystem, datafil  | file extension |  | 
+| uttryck                         | synonym | kontext  | engelska      | historik | källa
+| ------------------------------- | ------- | ---------| ------------- | -------- | -----
+| [filändelse](datafil#filändelsel)) | filsuffix  | filsystem | file extension |  | 
