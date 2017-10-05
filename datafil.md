@@ -11,6 +11,6 @@ Alla tecken, vanligtvis efter den sista punkten (.) i namnet på en datafil. Fil
     kanin.jpg, kanin.jpeg, kanin.image
 # katalog
 ## katalognamn
-En katalog är en särskild typ av datafil och har ingen "filändelse".
+En katalog är en särskild typ av datafil och har ingen "ändelse" i samma mening som en [filändelse](#filnamnändelse).
 
     katalog.d, .katalog
