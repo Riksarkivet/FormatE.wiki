@@ -8,9 +8,9 @@ En filnamn kan anges endast med ändelse. En sådan namngivning är vanligt i op
 # filändelse
 Alla tecken, vanligtvis efter den sista punkten (.) i namnet på en datafil. Filändelsen kan vara i ett specifikt format såsom "[8.3 filename](../blob/master/filename.md)". Notera att detta inte gäller [kataloger](#katalog). Ett möjligt undantag är [filnamn](#filnamn) som består endast av en ["ändelse"](#filnamnändelse).
 
-    kanin.jpg, kanin.jpeg, kanin.image
+    katalog/kanin.jpg, katalog/kanin.jpeg, katalog/kanin.image
 # katalog
 ## katalognamn
 En katalog är en särskild typ av datafil. En katalog har ingen "ändelse" i samma mening som en [filändelse](#filändelse), men kan vara en "katalognamnändelse" i samma mening som [filnamnändelse](#filnamnändelse).
 
-    katalog.d, .katalog
+    katalog/, katalog.d/, .katalog/
