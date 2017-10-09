@@ -1,4 +1,7 @@
-En animation är i princip rörlig bild, med eller utan ljud. Den tekniska implementeringen varierar, det vill säga, kodningen av bildrutorna och synkronisering med eventuell ljud. En animation kan exempelvis vara vektor-baserad, såsom  "Flash" men även SVG (med hjälp av skript eller CSS), eller bitmapbaserad, vanligtvis "GIF-animationer" men även video. Ett dataspråk kan sedan ha stöd för att framställa animationer, se exempelvis CSS, Javascript animationer,
+# Implementation
+En animation är förenklat en _sekvens av bitmappbilder_, _rörelse av objekt_ eller _transformation av objekt_, med eller utan ljud.
+
+Kodningen av sekvensen av bilder, och synkronisering med eventuell ljud kan tekniskt ta form på olika sätt. En animation kan exempelvis vara vektor-baserad, såsom  "Flash" men även SVG (med hjälp av skript eller CSS), eller helt bitmapbaserad, vanligtvis "GIF-animationer" men även kodas helt som video. Ett dataspråk kan sedan ha stöd för att framställa animationer, se exempelvis CSS, Javascript animationer,
 
 > https://javascript.info/animation
 
