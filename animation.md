@@ -1,6 +1,6 @@
 Det finns ett antal format för animationer med eller utan ljud. Format för animationer kan förenklat skiljas mellan kodningen av bilden, kodningen av rörelsen, och kodningen av synkronisering med eventuell ljud.
 
-Tekniskt kan en bild som ska röra sig vara antingen i bitmapp/raster eller vektor -grafik. Återgivningen av rörelse kan sedan kodas som sekventiella bilder eller instruktioner/funktioner som beräknar rörelser, flyttar bilder, eller "fyller i tomrummen", såsom interpolation.
+Tekniskt kan en bild som ska röra sig vara antingen i bitmapp/raster eller vektor -grafik. Återgivningen av rörelse kan sedan kodas som sekventiella bilder eller instruktioner/funktioner som beräknar rörelser, flyttar bilder ("sprites"), eller "fyller i tomrummen", såsom interpolation eller tweening/inbetweening.
 
 | kodning av bild | kodning av rörelse | format | exempel
 | --------------- | ------------------ | ------ | -------
