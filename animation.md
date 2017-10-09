@@ -2,7 +2,7 @@ Det finns ett antal format för animationer med eller utan ljud. Format för ani
 
 Tekniskt kan en bild som ska röra sig vara antingen i bitmapp/raster eller vektor -grafik. Återgivningen av rörelse kan sedan kodas som sekventiella bilder eller instruktioner/funktioner som beräknar rörelser, flyttar bilder, eller "fyller i tomrummen", såsom interpolation.
 
-| kodning av bild | kodning av rörelse | format | exampel
+| kodning av bild | kodning av rörelse | format | exempel
 | --------------- | ------------------ | ------ | -------
 | bitmap          | sekventuella rutor | [GIF](../blob/master/gif.md) | ...
 | bitmap          | sekventuella rutor | [MPEG](../blob/master/mpeg.md) | ...
