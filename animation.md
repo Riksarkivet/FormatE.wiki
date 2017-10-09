@@ -1,12 +1,17 @@
-# Implementation
-En animation är förenklat en _sekvens av bitmappbilder_, _rörelse av objekt_ eller _transformation av objekt_, med eller utan ljud.
+Det finns ett antal format för animationer med eller utan ljud. Format för animationer kan förenklat skiljas mellan kodningen av bilden, kodningen av rörelsen, och kodningen av synkronisering med eventuell ljud.
 
-Kodningen av sekvensen av bilder, och synkronisering med eventuell ljud kan tekniskt ta form på olika sätt. En animation kan exempelvis vara vektor-baserad, såsom  "[Flash](../blob/master/flv.md)" men även [SVG](../blob/master/svg.md) (med hjälp av skript eller [CSS](../blob/master/css.md)), eller helt bitmapbaserad, vanligtvis "[GIF](../blob/master/gif.md)-animationer" men även kodas helt som video. Ett dataspråk kan sedan ha stöd för att framställa animationer, se exempelvis CSS, Javascript animationer,
+Tekniskt kan en bild som ska röra sig vara antingen i bitmapp/raster eller vektor -grafik. Återgivningen av rörelse kan sedan kodas som sekventiella bilder eller instruktioner/funktioner som beräknar rörelser, flyttar bilder, eller "fyller i tomrummen", såsom interpolation.
 
-> https://javascript.info/animation
+| kodning av bild | kodning av rörelse | format | exampel
+| --------------- | ------------------ | ------ | -------
+| bitmap          | sekventuella rutor | [GIF](../blob/master/gif.md) | ...
+| bitmap          | sekventuella rutor | [MPEG](../blob/master/mpeg.md) | ...
+| bitmap          | instruktioner      | [SVG](../blob/master/svg.md) + Javascript | ...
+| bitmap/vektor   | instruktioner      | Javascript | https://javascript.info/js-animation
+| bitmap/vektor   | instruktioner      | Javascript | https://www.asciimator.net/
+| vektor          | instruktioner      | [CSS](../blob/master/css.md) | https://javascript.info/css-animations
+| vektor          | sekventiella rutor | [Flash](../blob/master/flv.md) | ...
+| vektor          | sekventiella rutor | [Flash](../blob/master/flv.md) | ...
 
-vilket dock vanligtvis sker genom raster eller vektor, men kan exempelvis även ske med text,
-
-> https://www.asciimator.net/
 
 
