@@ -1,2 +1,11 @@
 Tillitsmodeller är, förenklat, modeller för hur användare kan etablera tillit till varandra och information i datorbaserade system, vanligtvis centrala eller distribuerade system.
 
+| modell                                          | beskrivning    | mekanism
+| :---------------------------------------------- | :------------- | :-------------
+| [Web of trust](Web of trust)                    | Ett decentraliserat referenssystem där användarna intygar till­för­lit­lig­heten av information, exempelvis, att ett publikt nyckel till­hör angiven utställare. | <ul><li>Kryptering</li><li>[kryptografisk] Hash-funktion</li></ul>
+| [[(x.509)](../blob/master/x.509.mf)] [PKI](PKI) | Ett hierarkiskt referenssystem där en central användare granskar och intygar tillförlitligheten av information, exempelvis, att ett pub­likt nyckel tillhör angiven utställare. | <ul><li>Kryptering</li><li>[kryptografisk] Hash-funktion</li></ul>
+| [Länkade tidsstämplar](länkade tidsstämplar)    | Ett länkat referenssystem som kedjar dataintegriteten av  infor­ma­tion med dataintegriteten av annan information till en ackumul­er­ad dataintegritet. | [kryptografisk] Hash-funktion
+| [Vattenmärken](vattenmärken)                    | Ett referenssystem som sammanväver data eller information med en un­ik markering. | Steganografi
+| systematiska åtgärder | Aktiviteter i en process för hanteringen av information som etablerar ett referenssystem. Aktiviteterna kan vara automatiska, semi-automatiska eller manuella som kvalitetssäkrar da­ta eller information genom, exempelvis, arbetsrutiner, doku­men­ta­tion, metadata, stickprov, säkerhets­kon­troll­er. | <ul><li>Auktoritativt</li><li>Kognitivt</li><li>Socialt</li></ul>
+| [Metadata](metadata) | Ett relationellt referenssystem för att ange data eller information om data eller information. | <ul><li>Auktoritativt</li><li>Kognitivt</li><li>Socialt</li></ul>
+| säkerhetsåtgärder | Datorbaserade referenssystem som säkrar tillförlitlighet till data el­ler information genom, exempelvis, behörighetskontroll, kon­t­roll­summor, loggar, säker­hetsprotokoll. | Diverse
