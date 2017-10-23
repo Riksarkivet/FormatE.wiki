@@ -8,6 +8,6 @@ Understödjande mekanismer kan komplettera med information om _vad_, _när_, _hu
 * _vad_ som har fixerats, redigerats, raderats eller återgivits,
 * och _när_, _hur_ och av _vem_.
 
-Problemet är alltså rekursivt. Det följer att utan ett externt referenssystem är det in­te möjligt att bedöma _vad_ för information i ett digitalt format som hade fixerats, redigerats, ra­de­ra­ts eller återgivits, och _när_, _hur_ och av _vem_.
+Problemet är alltså rekursivt. Det följer att utan ett externt referenssystem är det in­te möjligt att bedöma _vad_ för information i ett digitalt format som hade fixerats, redigerats, ra­de­ra­ts eller återgivits, och _när_, _hur_ och av _vem_. 
 
 Det finns ett antal metoder för att intyga tillför­litlig­heten av data eller information i helhet eller delar. Dessa me­toder kan förenklat beskrivas etablera externa referens­system genom särskilda tekniska kontrollmekanismer, vanligtvis kryptografiska me­ka­nis­mer. Metoderna utgår från modeller som konceptualiserar tillit i datorbaserade system, vanligtvis centrala eller distribuerade system, så kallade, [tillitsmodeller](tillitsmodell).
