@@ -38,6 +38,11 @@ Ett certifikat intygar att ett nyckelpar härrör från en särskild fysisk elle
 
 > Digital Signatures [2002] s. 61:2.
 
+# Certifikatpolicy
+En certifikatpolicy är en omfattande och principiell beskrivning av hur [certifikatutfärdaren](#certifikatutfärdare) arbetar och de åtgärder som tas för att säkra och skapa tillit till sina certifikat.
+
+> Statskontorets rapport 2003:13 s. 21, 90.
+
 # Förteckning över återkallade certifikat
 En förteckning över återkallade certifikat (CRL - Certificate Revo­ca­tion List) innehåller information om giltigheten av certifikat. Förteckningen används för att säkerställa att certifikatet för signaturen var giltig vid tidpunkten för signering.
 
