@@ -39,7 +39,7 @@ Ett certifikat intygar att ett nyckelpar härrör från en särskild fysisk elle
 > Digital Signatures [2002] s. 61:2.
 
 # Certifieringsförfarande
-En beskrivning av hur certifikatutfärdaren praktiskt gör för att tillämpa och uppfylla sin certifikat­­policy.
+Ett certifieringsförfarande (CPS - Certification Practice Statement) är en beskrivning av hur certifikatutfärdaren praktiskt gör för att tillämpa och uppfylla sin certifikat­­policy.
 
 > Statskontorets rapport 2003:13 s. 21, 90.
 
@@ -54,7 +54,7 @@ Ett certifikat måste ha en begränsad livstid. Följande steg är möjliga i ce
 > Digital Signatures [2002] s. 65:3-2.
 
 # Förteckning över återkallade certifieringsutfärdare
-En förteckning över återkallade certifikatutfärdare. Informationen från en CARL används för att säkerställa att alla certifikatutfärdare för signaturen var giltiga vid tidpunkten för signerin­g­en.
+En förteckning över återkallade certifikatutfärdare (CARL - Certifi­ca­te Authority Revocation List) används för att säkerställa att alla certifikatutfärdare för signaturen var giltiga vid tidpunkten för signerin­g­en.
 
 > ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.2.
 
