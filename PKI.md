@@ -68,6 +68,11 @@ En förteckning över återkallade certifikat upprätthålls av en certifikatutf
 > Digital Signatures [2002] s. 82:3. Protokoll har föreslagits för att möjliggöra förfrågningar om ett certifikats status: [OCSP (Online Certificate Status Protocol)](#uppkopplat-certifikatstatusprotokoll) i RFC 2560, och SCVP (Simple Certificate Validation Protocol).<br/>
 > S.ä. ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.1.1.
 
+# Certifikatsförråd
+I ett certifikatsförråd (Certificate Repository) återfinns alla certifikat utfärdade av cer­ti­fikat­utfärdaren lagrade på en logiskt plats, exempelvis i en databas. Förrådet kan fungera som en central lagrings­plats för alla offentliga nycklar, och även alla upphävda certifikat.
+
+> Digital Signatures [2002] s. 65.
+
 # Tillitsmodeller
 Certifikat bygger på den tillit användarna har hos certifikatutfärdaren, och följaktligen för dess utfärdade certifikat. Frågan är om den tillit en certifikatutfärdare åtnjuter kan omfatta en an­nan certifikatutfärdare. Anledningen till att man vill använda flera certifikatutfärdare för att hant­era certifikat kan vara allt från de dataresurser som krävs, till de administrativa problem som upp­står, för att hantera större antal certifikat. En lösning är att sprida ut hantering av certifi­kat mel­­lan olika certifikatutfärdare.
 
