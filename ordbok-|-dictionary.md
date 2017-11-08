@@ -1,6 +1,7 @@
 | uttryck                        | synonym | kontext  | engelska      | historik | källa
 | ------------------------------ | ------- | ---------| ------------- | -------- | -----
 | [AA](PKI#attributauktoritet) | | PKI | Attribute Authority | |
+| [CARL](#förteckning över återkallade certifieringsutfärdare) | | Certifi­ca­te Authority Revocation List
 | [CPS](PKI#certifieringsförfarande) | | PKI | Certification Practice Statement | |
 | [CRL](PKI#förteckning-över-återkallade-certifikat) | | PKI | Certificate Revo­ca­tion List | |
 | [filändelse](datafil#filändelse) | filsuffix  | filsystem | file extension |  | 
