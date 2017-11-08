@@ -78,6 +78,19 @@ En certifikatutfärdare kan utfärda hemliga nycklar, men dessa bör inte använ
 
 > Digital Signatures [2002] s. 74:3-4.
 
+# Hårda och mjuka certifikat
+Ett "hårt certifikat" är ett certifikat utfärdat för en hemlig nyckel som är bundet till ett fy­siskt objekt, exempelvis ett "kort", vilket ska förhindra kopiering av den hemliga nyckeln. Ett "mjukt certifikat" är ett certifikat utfärdat för en hemlig nyckel som är förvarad, exempelvis, som en [datafil](datafil) på en hårddisk, vilket kan kopieras.
+
+# Hårda och mjuka nycklar
+En "hårt nyckel" är en hemlig nyckel som är bunden till ett fysiskt objekt, tillverkad enligt strikta metoder, exempelvis "smarta kort", vilket ska skydda mot olika former av attacker. En "mjuk nyckel" är en hemlig nyckel som är förvarad, exempelvis, som en [datafil](datafil) på en hårddisk.
+
+> Prop. 1999/2000:117 s. 23.
+
+# Registreringsauktoritet
+Ett registreringsauktoritet kan definieras som ansvarig för att autentisera och validera inkom­ma­n­­de begäran om certifikat. Ett registreringsauktoritet kan uppställas som en fysisk resurs för att hant­era en logisk fördelning av arbetsuppgifter som annars sköts av certifikatutfärdaren, vilket av­last­ar certifikatutfärdarens arbetsbörda. En certifikatutfärdare kan således uppställa en eller flera registreringsauktoriteter som hanterar själva certifikatsprocessen mot allmänheten.
+
+>  Digital Signatures [2002] s. 64.
+
 # Roaming certifikat
 Ett certifikat som är "roaming" (Roaming Credentials) lagras krypterat på en central server och hämtas säkert av användaren till den lokala klienten vid exempelvis signering eller kryptering/dekryptering av data.
 
@@ -105,6 +118,7 @@ I en korsvis modell sker en kors-certifikation (cross-certification) där en cer
 Problemet med en korsvis modell är att det utfärdade certifikatet kan fortsätta "kors-certifieras" mellan flera certifikatutfärdare, bortom vad som ursprungligen var tänkt av den första certifi­kat­utfärdaren, samtidigt som användaren förväntas lita på att alla certifikat som inkluderats ge­n­om denna kors-certifiering är pålitliga. Det vill säga, om två certifikatutfärdare certifierar vara­n­dra kan den ena certifikatutfärdaren certifiera ytterligare en certifikatutfärdare som det and­ra certifikatutfärdares användare kommer att acceptera som en pålitlig certifikatutfärdare. Det anses inte vara praktiskt att uppställa regler mellan certifikatutfärdarna i syfte att enbart "vidare-kors-certifiera" under vissa omständigheter.
 
 De andra två modellerna, [mesh](#mesh) och [bro](#bro), försöker hantera prob­lem­et som uppstår med den kors-certifiering.
+
 ## Mesh
 I en mesh -modell måste samtliga certifikatutfärdare måste certifiera varandra; "mesh-certifiering". Om två certifikatutfärdare certifierar varandra får den ena certifikatutfärdaren inte certifiera en ny certi­fi­katutfärdare förrän den andra certifikatutfärdaren också certifierat den nya certi­fi­kat­utfärdaren, och den nya certifikatutfärdaren måste i sin tur certifiera de andra två certifi­kat­utfärdarna. Det betyder att det samtliga certifikatutfärdare måste certifiera alla andra certifikat­utfärdare innan de släpps in i certifikatsnätverket. Problemet är att dessa typer av mesh-nät­verk snabbt blir svårhanterliga eftersom certifikaten växer geometriskt när antalet certifikat­utfärdare växer linjärt.
 
