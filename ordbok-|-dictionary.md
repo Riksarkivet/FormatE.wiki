@@ -9,4 +9,4 @@
 | [kommandotolksgränssnitt](cli) | CLI, CUI  | användargränssnitt, API | Command-Line Interface, Command-line Language Interpreter
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol | |
 | [RA](PKI#registreringsauktoritet) | | PKI | Registration Authority | |
-
+| [TSA](PKI#tidstämpelsauktoritet) | | PKI | Time-Stamping Authority | |
