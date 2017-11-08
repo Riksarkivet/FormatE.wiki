@@ -96,6 +96,12 @@ Ett certifikat som är "roaming" (Roaming Credentials) lagras krypterat på en c
 
 > Digital Signatures [2002] s. 75:1.
 
+# Tidstämpelsauktoritet
+En tidstämpelsauktoritet är en pålitlig källa som kan förse ett givet hashvärde med en tid­stäm­p­el. En tidstämpel består av ett signerat information med det hashvärdet som signerats [stäm­plats], vem som har utfört signeringen [tidstämplingen] av hashvärdet, och tidpunkten för stämpeln. Detta bevisar att det tidstämplade informationen existerade före tidpunkten för stämpling.
+
+> ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.3. <br/>
+> ETSI TS 101 903 v1.4.2 (2010-12) a. 7.1.4.
+
 # Tillitsmodeller
 Certifikat bygger på den tillit användarna har hos certifikatutfärdaren, och följaktligen för dess utfärdade certifikat. Frågan är om den tillit en certifikatutfärdare åtnjuter kan omfatta en an­nan certifikatutfärdare. Anledningen till att man vill använda flera certifikatutfärdare för att hant­era certifikat kan vara allt från de dataresurser som krävs, till de administrativa problem som upp­står, för att hantera större antal certifikat. En lösning är att sprida ut hantering av certifi­kat mel­­lan olika certifikatutfärdare.
 
