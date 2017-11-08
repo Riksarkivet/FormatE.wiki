@@ -14,6 +14,11 @@ En PKI namnges efter tillitsmodellen för att organisera certifikatutfärdare, e
 
 Den grundläggande principen är att en fysisk eller juridisk person, genom ett certifikat, associeras med ett "nyckelpar" [hemlig och offentlig nyckel]. En PKI utgörs i princip av certifikaten och certifikatutfärdarna, och den tillit användarna har för dessa.
 
+# Arkivering och återskapande av nycklar
+Ett certifieringsorgan kan erbjuda "arkivering" av nycklar i syfte att återställa förlorade nycklar. Med "arkivering" åsyftas "lagring", och inte en arkivrättsligt innebörd. En nyckel som används för digital signering bör emellertid aldrig arkiveras.
+
+> Digi­tal Signatures [2002] s. 74:4. 
+
 # Certifikat
 Ett certifikat associerar en fysisk eller juridisk person med ett nyckelpar. Certifikatet intygar att en digital signatur har framställts av ett nyckelpar som tillhör en specifik fysiska eller juridiska person, vanligtvis samma person som är utställt i signaturen.
 
