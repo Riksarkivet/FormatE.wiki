@@ -32,7 +32,7 @@ Informationen från en CRL används för att säkerställa att certifikatet för
 
 > ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.1-C.4.1.1.
 
-En förteckning över återkallade certifikat upprätthålls av en certifikatutfärdare efter att certi­fikatet antingen markerats som ogiltigt i eller borttagits från platsen där certifikaten för­varas. Problemet är att förteckningarna publiceras inom specifika intervaller, och en hemlig nyckel som inte är tillförlitlig är fortfarande i bruk tills förteckningen uppdaterats.
+En förteckning över återkallade certifikat upprätthålls av en certifikatutfärdare efter att certi­fikatet antingen markerats som ogiltigt i eller borttagits från platsen där certifikaten för­varats. Problemet är att förteckningarna publiceras inom specifika intervaller, och ett nyckelpar som inte längre är tillförlitlig är fortfarande i "giltig" tills förteckningen uppdaterats.
 
 > Digital Signatures [2002] s. 82:3. Protokoll har föreslagits för att möjliggöra förfrågningar om ett certifikats status: [OCSP (Online Certificate Status Protocol)](#uppkopplat-certifikatstatusprotokoll) i RFC 2560, och SCVP (Simple Certificate Validation Protocol).<br/>
 > S.ä. ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.1.1.
