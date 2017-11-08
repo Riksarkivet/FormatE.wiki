@@ -28,7 +28,7 @@ Ett certifikat intygar att ett nyckelpar härrör från en särskild fysisk elle
 > Digital Signatures [2002] s. 61:2.
 
 # Förteckning över återkallade certifikat
-Informationen från en förteckning över återkallade certifikat används för att säkerställa att certifikatet för signaturen var giltig vid tidpunkten för signering.
+En förteckning över återkallade certifikat (CRL - Certificate Revo­ca­tion List) innehåller information om giltigheten av certifikat. Förteckningen används för att säkerställa att certifikatet för signaturen var giltig vid tidpunkten för signering.
 
 > ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.1-C.4.1.1.
 
@@ -69,10 +69,10 @@ I en bro -modell finns en "bro-certifikatutfärdare" (Bridge CA) som är en cent
 > Digital Signatures [2002] s. 75-78.
 
 # Uppkopplat certifikatstatusprotokoll
-Ett protokoll för att direkt kontrollera status för ett certifikat istället för att kontrollera senaste status för ett certifikat i en [Förteckning över återkallade certifikat](#f%C3%B6rteckning-%C3%B6ver-%C3%A5terkallade-certifikat).
+Ett uppkopplat certifikatstatusprotokoll (OCSP - Online Certi­ficate Status Protocol) definierar ett gränssnitt för att anropa certifikatutfärdaren efter status för ett certifikat vid validering. Gensvaret används för att säkerställa att certifikatet för signaturen var giltig vid tidpunkten för signeringen.
 
-Informationen från OSCP används för att säkerställa att certifikatet för signaturen var giltig vid tidpunkten för signeringen. 
+Protokollet möjliggör för användare att kontroller vilket status ett certifikat har för vid en given tidpunkt. Det kan jämföras med [Förteckning över återkallade certifikat](#f%C3%B6rteckning-%C3%B6ver-%C3%A5terkallade-certifikat) som endast informerar om senast kända status för ett certifikat.
 
-En begäran om ett certifikats tillstånd genom OSCP ger en respons om certifikatets status. Status­meddelanden arkiveras inte av någon aktör så det faller på verifieraren av en signatur att statusmeddelanden lagras korrekt.
+Ett anrop om ett certifikats status genom protokollet ger en respons om certifikatets status. Status­meddelanden arkiveras inte av någon aktör så det faller på verifieraren av en signatur att statusmeddelanden lagras korrekt.
 
 > ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.1.2).
