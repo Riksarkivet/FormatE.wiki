@@ -28,7 +28,7 @@ Ett certifikat intygar att ett nyckelpar härrör från en särskild fysisk elle
 > Digital Signatures [2002] s. 61:2.
 
 # Förteckning över återkallade certifikat
-Informationen från en CRL används för att säkerställa att certifikatet för signaturen var giltig vid tidpunkten för signeringen
+Informationen från en förteckning över återkallade certifikat används för att säkerställa att certifikatet för signaturen var giltig vid tidpunkten för signering.
 
 > ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.1-C.4.1.1.
 
