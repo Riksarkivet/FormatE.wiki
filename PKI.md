@@ -53,6 +53,11 @@ Ett certifikat måste ha en begränsad livstid. Följande steg är möjliga i ce
 
 > Digital Signatures [2002] s. 65:3-2.
 
+# Förteckning över återkallade certifieringsutfärdare
+En förteckning över återkallade certifikatutfärdare. Informationen från en CARL används för att säkerställa att alla certifikatutfärdare för signaturen var giltiga vid tidpunkten för signerin­g­en.
+
+> ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.2.
+
 # Förteckning över återkallade certifikat
 En förteckning över återkallade certifikat (CRL - Certificate Revo­ca­tion List) innehåller information om giltigheten av certifikat. Förteckningen används för att säkerställa att certifikatet för signaturen var giltig vid tidpunkten för signering.
 
