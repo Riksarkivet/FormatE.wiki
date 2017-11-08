@@ -38,10 +38,20 @@ Ett certifikat intygar att ett nyckelpar härrör från en särskild fysisk elle
 
 > Digital Signatures [2002] s. 61:2.
 
+# Certifieringsförfarande
+En beskrivning av hur certifikatutfärdaren praktiskt gör för att tillämpa och uppfylla sin certifikat­­policy.
+
+> Statskontorets rapport 2003:13 s. 21, 90.
+
 # Certifikatpolicy
 En certifikatpolicy är en omfattande och principiell beskrivning av hur [certifikatutfärdaren](#certifikatutfärdare) arbetar och de åtgärder som tas för att säkra och skapa tillit till sina certifikat.
 
 > Statskontorets rapport 2003:13 s. 21, 90.
+
+# Certifikatets livscykel
+Ett certifikat måste ha en begränsad livstid. Följande steg är möjliga i certifi­kat­ets livscykel efter utfärdande: förnyande, förfallande eller upphävande.
+
+> Digital Signatures [2002] s. 65:3-2.
 
 # Förteckning över återkallade certifikat
 En förteckning över återkallade certifikat (CRL - Certificate Revo­ca­tion List) innehåller information om giltigheten av certifikat. Förteckningen används för att säkerställa att certifikatet för signaturen var giltig vid tidpunkten för signering.
