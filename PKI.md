@@ -7,8 +7,8 @@ PKI (Public Key Infrastructure) eller "öppna nyckelsystemet" är ett system som
 * bestämt certifikatformat,
 * samt, användarnas tillit till certifikatutfärdaren.
 
-> `Prop. 1999/2000:117 s. 22` <br/>
-> `Digital Signatures [2002] s. 53:1`
+> Prop. 1999/2000:117 s. 22. <br/>
+> Digital Signatures [2002] s. 53:1.
 
 En PKI namnges efter tillitsmodellen för att organisera certifikatutfärdare, exempelvis, [hierar­k­isk PKI](#hierarkiskt), [kors-certifikation PKI](#korsvist), [mesh PKI](#mesh), [bro PKI](#bro).
 
@@ -25,7 +25,17 @@ Utfärdandet av certifikat introducerar en [betrodd] tredje part eller TTP (Trus
 
 Ett certifikat intygar att ett nyckelpar härrör från en särskild fysisk eller juridisk person. Ett certifikat skyddar inte mot ett certifierat hemlig nyckeln som obehörigen kopierats och använts av någon annan.
 
-> `Digital Signatures [2002] s. 61:2.`
+> Digital Signatures [2002] s. 61:2.
+
+# Förteckning över återkallade certifikat
+Informationen från en CRL används för att säkerställa att certifikatet för signaturen var giltig vid tidpunkten för signeringen
+
+> ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.1-C.4.1.1.
+
+En förteckning över återkallade certifikat upprätthålls av en certifikatutfärdare efter att certi­fikatet antingen markerats som ogiltigt i eller borttagits från platsen där certifikaten för­varas. Problemet är att förteckningarna publiceras inom specifika intervaller, och en hemlig nyckel som inte är tillförlitlig är fortfarande i bruk tills förteckningen uppdaterats.
+
+> Digital Signatures [2002] s. 82:3. Protokoll har föreslagits för att möjliggöra förfrågningar om ett certifikats status: [OCSP (Online Certificate Status Protocol)](#uppkopplat-certifikatstatusprotokoll) i RFC 2560, och SCVP (Simple Certificate Validation Protocol).<br/>
+> S.ä. ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.1.1.
 
 # Tillitsmodeller
 Certifikat bygger på den tillit användarna har hos certifikatutfärdaren, och följaktligen för dess utfärdade certifikat. Frågan är om den tillit en certifikatutfärdare åtnjuter kan omfatta en an­nan certifikatutfärdare. Anledningen till att man vill använda flera certifikatutfärdare för att hant­era certifikat kan vara allt från de dataresurser som krävs, till de administrativa problem som upp­står, för att hantera större antal certifikat. En lösning är att sprida ut hantering av certifi­kat mel­­lan olika certifikatutfärdare.
@@ -56,4 +66,11 @@ Den tredje modellen [bro](#bro) försöker hantera problemet som uppstår vid [k
 ## Bro
 I en bro -modell finns en "bro-certifikatutfärdare" (Bridge CA) som är en central anknytningspunkt för samtliga certifikat­utfärd­are att certifiera sig mot genom att följa bro- certifikatutfärdarens regler. Bro-certifikat­ut­färd­aren är inte en certifikatutfärdare som vänder sig mot användarna utan organiserar enb­art certifikatutfärdarna.
 
-> `Digital Signatures [2002] s. 75-78.`
+> Digital Signatures [2002] s. 75-78.
+
+# Uppkopplat certifikatstatusprotokoll
+Informationen från OSCP används för att säkerställa att certifikatet för signaturen var giltig vid tidpunkten för signeringen. 
+
+En begäran om ett certifikats tillstånd genom OSCP ger en respons om certifikatets status. Status­meddelanden arkiveras inte av någon aktör så det faller på verifieraren av en signatur att statusmeddelanden lagras korrekt.
+
+> ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.1.2).
