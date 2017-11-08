@@ -1,4 +1,4 @@
-# Inledning
+# Definition
 PKI (Public Key Infrastructure) eller "öppna nyckelsystemet" är ett system som inte har en klar definition, men kännetecknas av vissa utmärkande drag:
 * utfärdandet av certifikatet är viktigt,
 * distribution av certifikatet genom antingen en öppen katalogtjänst eller individuella utskick,
