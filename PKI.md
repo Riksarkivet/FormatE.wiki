@@ -10,7 +10,7 @@ PKI (Public Key Infrastructure) eller "öppna nyckelsystemet" är ett system som
 > `Prop. 1999/2000:117 s. 22` <br/>
 > `Digital Signatures [2002] s. 53:1`
 
-En PKI namnges efter metoden att organisera certifikatutfärdare, exempelvis, "hierar­k­isk PKI", "kors-certifikation PKI", eller "mesh PKI".
+En PKI namnges efter tillitsmodellen för att organisera certifikatutfärdare, exempelvis, [hierar­k­isk PKI](#hierar­k­iskt), [kors-certifikation PKI](korsvist), [mesh PKI](#mesh), [bro](#bro).
 
 Den grundläggande principen är att en fysisk eller juridisk person, genom ett certifikat, associeras med ett "nyckelpar" [hemlig och offentlig nyckel]. En PKI utgörs i princip av certifikaten och certifikatutfärdarna, och den tillit användarna har för dessa.
 
@@ -20,11 +20,41 @@ Ett certifikat associerar en fysisk eller juridisk person med ett nyckelpar. Cer
 Varje nyckelpar är unikt men tekniskt inte sammankopplat till någon särskild identitet. En mottagare som antingen inte har ett certifikat eller ett certifikat som inte är giltigt kan inte med säkerhet bedöma att signaturen har framställts av ett nyckelpar som tillhör sändaren. Vem som helst kan generera ett nyckelpar och hävda att den tillhör någon annan. Mottagaren behöver således verifiera att signaturen tillhör rätt utställare; vems nyckelpar har använts för att framställa en digital signatur?
 
 Det följer att lösningen inte kan vara uteslutande teknisk, och kräver administrativ, juridisk och organisatorisk stöd.
-
+## Certifikatutfärdare
 Utfärdandet av certifikat introducerar en [betrodd] tredje part eller TTP (Trusted Third Party), en så kallad "certifikatutfärdare" eller CA (Certification Authority), som understödjer trans­aktionen mellan utställaren och mottagaren. Certifikatutfärdaren har ansvar att utfärda, hant­era och upphäva certifikat.
 
-Ett certifikat intygar att ett nyckelpar härrör från en särskild fysisk eller juridisk person. Certifikatet är ant­ing­en digitalt signerat med certifikatutfärdarens hemliga nyckel, det vill säga, "själv-signerat" (self-certification eller self-signed certificate) eller en annan certifikatutfärdares hemliga nyckel.
+Ett certifikat intygar att ett nyckelpar härrör från en särskild fysisk eller juridisk person. Ett certifikat skyddar inte mot ett certifierat hemlig nyckeln som obehörigen kopierats och använts av någon annan.
 
-> `Digital Signatures [2002] s. 61:2.
+> `Digital Signatures [2002] s. 61:2.`
 
-Tillit till certifikat förutsätter att den hemliga nyckeln inte obehörigen kopierats eller använts av någon annan.
+# Tillitsmodeller
+Certifikat bygger på den tillit användarna har hos certifikatutfärdaren, och följaktligen för dess utfärdade certifikat. Frågan är om den tillit en certifikatutfärdare åtnjuter kan omfatta en an­nan certifikatutfärdare. Anledningen till att man vill använda flera certifikatutfärdare för att hant­era certifikat kan vara allt från de dataresurser som krävs, till de administrativa problem som upp­står, för att hantera större antal certifikat. En lösning är att sprida ut hantering av certifi­kat mel­­lan olika certifikatutfärdare.
+
+Ett certifikat är ant­ing­en digitalt signerat med certifikatutfärdarens hemliga nyckel, det vill säga, "själv-signerat" (self-certification eller self-signed certificate) eller med en annan certifikatutfärdares hemliga nyckel.
+
+Det finns alltid ett ursprungligt certifikat -- "rot-certifikatet" -- som antingen utgör "huvudcerti­fika­t­et" mellan certifikatutfärdaren och användarna eller utgör grunden för mer komplicerade certifi­kat-strukturer mellan flera certifikatutfärdare. Rot-certifikatet är, som andra certifikat, antingen själv-signerat eller signerat av en annan certifikatutfärdare.
+
+I ett hierarkiskt certifikat-struktur utgör ett rot-certifikat grunden för andra certifikatutfärdare som använder rot-certifikatet, eller certifikat härledda från rot-certifikatet, för att utfärda ytter­ligare certifikat istället för att "själv-signera" certifikat. Inom denna hierarki kan användarens tillit knytas till en gemensam grund; rot-certifikatet.
+
+Frågan är hur man kan koppla ihop flera certifikat från olika rot-certifikat. En användare kan all­tid medge tillit till varje certifikat eller rot-certifikat. Det kan emellertid bli betungande för an­v­än­d­aren att hantera alla certifikat.
+
+Det finns tre modeller till förfogande för att utvidga tillit från en certifikatutfärdare till en annan eller andra certifikatutfärdare, och där den senare modellerna försöker hantera problemen som upp­står med de tidigare modellerna: [kors-certifikation](#kors-certifikat), [mesh-certifikat](#mesh-certifikat), [bro-certifikatutfärdare](#bro-certifikat). 
+[hierar­k­isk PKI](#hierar­k­iskt), [kors-certifikation](#korsvis), [mesh-certifikat](#mesh), [bro-certifikatutfärdare](#bro).
+
+## Hierarkiskt
+I en hierarkisk organisering av certifikat och certifikatutfärdare finns en certifikatutfärdare som utfärdar alla efterföljande certifikat.
+
+## Korsvist
+I en korsvis modell sker en kors-certifikation (cross-certification) där en certifikatutfärdare (X) utfärdar ett certifi­kat för en annan certifikatutfärdares (Y) certifikat eller rot-certifikat, samtidigt som den certifi­ka­t­utfärdaren (Y) utfärdar motsvarande certifikat eller rot-certifikat till den första certifikat­ut­färdaren (X).
+
+Problemet med en korsvis modell är att det utfärdade certifikatet kan fortsätta "kors-certifieras" mellan flera certifikatutfärdare, bortom vad som ursprungligen var tänkt av den första certifi­kat­utfärdaren, samtidigt som användaren förväntas lita på att alla certifikat som inkluderats ge­n­om denna kors-certifiering är pålitliga. Det vill säga, om två certifikatutfärdare certifierar vara­n­dra kan den ena certifikatutfärdaren certifiera ytterligare en certifikatutfärdare som det and­ra certifikatutfärdares användare kommer att acceptera som en pålitlig certifikatutfärdare. Det anses inte vara praktiskt att uppställa regler mellan certifikatutfärdarna i syfte att enbart "vidare-kors-certifiera" under vissa omständigheter.
+
+De andra två modeller, [mesh](#mesh) och [bro](#bro), som försöker hantera prob­lem­et som uppstår med den kors-certifiering.
+## Mesh
+I en mesh -modell måste samtliga certifikatutfärdare måste certifiera varandra; "mesh-certifiering". Om två certifikatutfärdare certifierar varandra får den ena certifikatutfärdaren inte certifiera en ny certi­fi­katutfärdare förrän den andra certifikatutfärdaren också certifierat den nya certi­fi­kat­utfärdaren, och den nya certifikatutfärdaren måste i sin tur certifiera de andra två certifi­kat­utfärdarna. Det betyder att det samtliga certifikatutfärdare måste certifiera alla andra certifikat­utfärdare innan de släpps in i certifikatsnätverket. Problemet är att dessa typer av mesh-nät­verk snabbt blir svårhanterliga eftersom certifikaten växer geometriskt när antalet certifikat­utfärdare växer linjärt.
+
+Den tredje modellen [bro](#bro) försöker hantera problemet som uppstår vid [kors-certifiering](#korsvist) och mesh-certifikat.
+## Bro
+I en bro -modell finns en "Bro-certifikatutfärdare" ("Bridge CA") som är en central anknytningspunkt för samtliga certifikat­utfärd­are att certifiera sig mot genom att följa bro- certifikatutfärdarens regler. Bro-certifikat­ut­färd­aren är inte en certifikatutfärdare som vänder sig mot användarna utan organiserar enb­art certifikatutfärdarna
+
+> `Digital Signatures [2002] s. 75-78.`
