@@ -54,6 +54,6 @@ I en mesh -modell måste samtliga certifikatutfärdare måste certifiera varandr
 
 Den tredje modellen [bro](#bro) försöker hantera problemet som uppstår vid [kors-certifiering](#korsvist) och mesh-certifikat.
 ## Bro
-I en bro -modell finns en "bro-certifikatutfärdare" ("Bridge CA") som är en central anknytningspunkt för samtliga certifikat­utfärd­are att certifiera sig mot genom att följa bro- certifikatutfärdarens regler. Bro-certifikat­ut­färd­aren är inte en certifikatutfärdare som vänder sig mot användarna utan organiserar enb­art certifikatutfärdarna.
+I en bro -modell finns en "bro-certifikatutfärdare" (Bridge CA) som är en central anknytningspunkt för samtliga certifikat­utfärd­are att certifiera sig mot genom att följa bro- certifikatutfärdarens regler. Bro-certifikat­ut­färd­aren är inte en certifikatutfärdare som vänder sig mot användarna utan organiserar enb­art certifikatutfärdarna.
 
 > `Digital Signatures [2002] s. 75-78.`
