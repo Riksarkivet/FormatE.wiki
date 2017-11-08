@@ -8,5 +8,5 @@
 | CUI | [CLI](cli) | användargränssnitt | Command-line User Interface, Console User Interface, Character User Interface
 | [kommandotolksgränssnitt](cli) | CLI, CUI  | användargränssnitt, API | Command-Line Interface, Command-line Language Interpreter
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol | |
-
+| [RA](PKI#registreringsauktoritet) | | PKI | Registration Authority | |
 
