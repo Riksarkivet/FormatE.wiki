@@ -19,6 +19,12 @@ Ett certifieringsorgan kan erbjuda "arkivering" av nycklar i syfte att återstä
 
 > Digi­tal Signatures [2002] s. 74:4. 
 
+# Attributauktoritet
+En attributauktoritet (AA - Attribute Authority) utställer attributcertifikat som binder en eller flera attribut till en identitet. Attributen certifierar identitetens behörighet. Detta kan exempelvis vara den funktion eller roll som identiteten har i en organisation med den juridiska behörighet som tillåter att en juridisk hand­ling eller åtgärd kan vidtas, såsom fullmakt att binda organisation till ett avtal. Attributs­auktoriteter upprättas vanligtvis inom organisationer, vilka bäst vet varje individs behörighet inom organisationen. Attributscertifikat kan också ha korta giltighetsperioder, exempelvis vara giltig en­d­ast för en dag.
+
+> ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.3.4.<br/>
+> ETSI TS 101 903 V1.4.2 (2010-12) a. 7.2.8).
+
 # Certifikat
 Ett certifikat associerar en fysisk eller juridisk person med ett nyckelpar. Certifikatet intygar att en digital signatur har framställts av ett nyckelpar som tillhör en specifik fysiska eller juridiska person, vanligtvis samma person som är utställt i signaturen.
 
