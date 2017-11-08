@@ -10,7 +10,7 @@ PKI (Public Key Infrastructure) eller "öppna nyckelsystemet" är ett system som
 > `Prop. 1999/2000:117 s. 22` <br/>
 > `Digital Signatures [2002] s. 53:1`
 
-En PKI namnges efter tillitsmodellen för att organisera certifikatutfärdare, exempelvis, [hierar­k­isk PKI](#hierar­k­iskt), [kors-certifikation PKI](korsvist), [mesh PKI](#mesh), [bro](#bro).
+En PKI namnges efter tillitsmodellen för att organisera certifikatutfärdare, exempelvis, [hierar­k­isk PKI](#hierarkiskt), [kors-certifikation PKI](#korsvist), [mesh PKI](#mesh), [bro PKI](#bro).
 
 Den grundläggande principen är att en fysisk eller juridisk person, genom ett certifikat, associeras med ett "nyckelpar" [hemlig och offentlig nyckel]. En PKI utgörs i princip av certifikaten och certifikatutfärdarna, och den tillit användarna har för dessa.
 
@@ -39,7 +39,7 @@ I ett hierarkiskt certifikat-struktur utgör ett rot-certifikat grunden för and
 Frågan är hur man kan koppla ihop flera certifikat från olika rot-certifikat. En användare kan all­tid medge tillit till varje certifikat eller rot-certifikat. Det kan emellertid bli betungande för an­v­än­d­aren att hantera alla certifikat.
 
 Det finns tre modeller till förfogande för att utvidga tillit från en certifikatutfärdare till en annan eller andra certifikatutfärdare, och där den senare modellerna försöker hantera problemen som upp­står med de tidigare modellerna: [kors-certifikation](#kors-certifikat), [mesh-certifikat](#mesh-certifikat), [bro-certifikatutfärdare](#bro-certifikat). 
-[hierar­k­isk PKI](#hierar­k­iskt), [kors-certifikation](#korsvis), [mesh-certifikat](#mesh), [bro-certifikatutfärdare](#bro).
+[hierar­k­isk PKI](#hierarkiskt), [kors-certifikation](#korsvist), [mesh-certifikat](#mesh), [bro-certifikatutfärdare](#bro).
 
 ## Hierarkiskt
 I en hierarkisk organisering av certifikat och certifikatutfärdare finns en certifikatutfärdare som utfärdar alla efterföljande certifikat.
