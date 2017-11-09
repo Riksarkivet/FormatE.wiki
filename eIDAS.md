@@ -1,7 +1,7 @@
 # Inledning
 Förkortningen eIDAS refererar till *Europaparlamentets och rådets förordning (EU) nr 910/2014 av den 23 juli 2014 om elektronisk identifiering och betrodda tjänster för elektroniska transaktioner på den inre marknaden och om upphävande av direktiv 1999/93/EG* [förordning (EU) nr 910/2014]. Förordningen och till den utfärdade genomförandeakter reglerar bland annat [elektronisk stämpel](#elektronisk-stämpel), [elektronisk tidsstämpel](#elektronisk-tidsstämpel), [elektronisk underskrift](#elektronisk-underskrift).
 
-Syftet här är inte att redogöra förordningen. På denna sida återfinns istället en överblick av relevanta definitioner i jämförelse med datatekniska uttryck för att tydliggöra och avgränsa innebörden av termer och begrepp.
+Syftet här är inte att redogöra förordningen. På denna sida återfinns istället en överblick av relevanta definitioner i jämförelse med data- och informationstekniska uttryck för att tydliggöra och avgränsa innebörden av termer och begrepp.
 
 # Avancerad Elektronisk Underskrift
 ## CAdES
@@ -35,6 +35,10 @@ En avancerad elektronisk stämpel är en [elektronisk stämpel](#elektronisk-st�
 En kvalificerad elektronisk stämpel är en [avancerad elektronisk stämpel](avancerad-elektronisk-stämpel) (art. 3.27, 3.32, bilaga 2) men med ytterligare krav på hur stämpeln framställs (art. 3.32, bilaga 2) samt vara baserad på en [kvalificerad certifikat](#kvalificerad -certifikat) för elektroniska stämplar (art. 3.30, 3.29, bilaga 3).
 
 # Elektronisk tidsstämpel
+En elektronisk tidsstämpling är definierad i förordning (EU) nr 910/2014 som *uppgifter i elektronisk form som binder andra uppgifter i elektronisk form till en viss tidpunkt och därmed utgör bevis för att de senare uppgifterna existerade vid den tidpunkten* (art. 3.33). 
+
+## Kvalificerad elektronisk tidsstämpling
+En kvalificerad elektronisk tidsstämpling är en [elektronisk tidsstämpel](#elektronisk-tidsstämpel) (art. 3.34, 42) som binder *datumet och tiden till uppgifter så att möjligheten att uppgifterna ändras utan att det går att upptäcka rimligtvis kan uteslutas* (art. 42.1.a), *grundad på en korrekt tidskälla som är kopplad till [samordnad universaltid](UTC)* (art. 42.1.b) och *undertecknad med hjälp av en avancerad elektronisk underskrift eller förseglad med en avancerad elektronisk stämpel från den kvalificerade tillhandahållaren av betrodda tjänster eller genom en likvärdig metod* (42.1.c).
 
 # Elektronisk underskrift
 En elektronisk underskrift är definierad i förordning (EU) nr 910/2014 som *uppgifter i elektronisk form som är fogade till eller logiskt knutna till andra uppgifter i elektronisk form och som används av undertecknaren för att skriva under.* (art. 3.10).
