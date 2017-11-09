@@ -10,7 +10,7 @@ Ett certifikat är *ett elektroniskt intyg som kopplar valideringsuppgifter för
 För avancerade elektroniska underskrifter (art. 3.11) är det ett krav att un­der­skriften är *unikt knuten till undertecknaren* (art. 26.a) och att *undertecknaren ska kunna id­enti­fie­ras genom den* (art. 26.b), medan för elektroniska stämplar (art. 3.26) gäller att stämpeln är *knuten uteslutande till skaparen* (art. 36.a) och att ska­paren *ska kunna identifieras genom det* (art. 36.b).
 
 För [digitala signaturer](digital-signatur) är det vanligt att ett certifikat knyter en undertecknare till en [digital signatur](digital-signatur) och därigenom bekräftar särskilda attribut såsom namn eller pseudonym.
-## Kvalificerade certifikat
+## Kvalificerad certifikat
 Kvalificerade elektroniska underskrifter (art. 3.12) och stämplar (art. 3.27) ska vara baserade på kvalificerade certifikat (art. 28.1 respektive art. 38.1), vilka definieras i bilaga I för elektroniska underskrifter (art. 3.15) och bilaga III för elektroniska stämplar (art. 3.30).
 # Elektronisk dokument
 Ett elektroniskt dokument är ett *innehåll lagrat i elektronisk form, i synner­het som ljud-, bild- eller audiovisuell inspelning* (art. 3.35) med rättslig effekt i enlighet med art. 46.
@@ -36,6 +36,6 @@ I E-legitimationsnämndens modellbeskrivning av **Svensk e-legitimation** (20120
 # Avancerad elektronisk underskrift
 En avancerad elektronisk underskrift (art. 3.11) ska vara unikt knuten till (art. 26.a) och kunna identifiera undertecknaren (art. 26.b), samt *skapad på grundval av uppgifter för skapande av elektroniska underskrifter som undertecknaren med hög grad av tillförlitlighet kan använda uteslutande under sin egen kontroll* och *kopplad till de uppgifter som den används för att underteckna på ett sådant sätt att alla efterföljande ändringar av uppgifterna kan upptäckas* (art. 26.d).
 # Kvalificerad elektronisk underskrift
-En kvalificerad underskrift (art. 3.12) är en [avancerad elek­tro­nisk underskrift](#avancerad-elek­tro­nisk-underskrift) men med ytterligare krav på hur underskriften framställs (art. 3.23, bilaga 2) samt ska vara baserad på ett [kvalificerat certifikat](#kvalificerat-certifikat) för elektroniska underskrifter (art. 3.15, 3.14).
+En kvalificerad underskrift (art. 3.12) är en [avancerad elek­tro­nisk underskrift](#avancerad-elek­tro­nisk-underskrift) men med ytterligare krav på hur underskriften framställs (art. 3.23, bilaga 2) samt ska vara baserad på ett [kvalificerad certifikat](#kvalificerad-certifikat) för elektroniska underskrifter (art. 3.15, 3.14).
 # PAdES
 # XAdES
