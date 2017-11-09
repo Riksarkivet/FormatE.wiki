@@ -12,10 +12,11 @@
 | [certifikat](eIDAS#certifikat) | | [eIDAS](eIDAS) | certificate | 
 | [digital signatur](digital-signatur) | | | digital signature | 
 | digital stämpel | | | digital stamp | 
-| [elektronisk signatur](eIDAS#elektronisk-signatur) | | [eIDAS](eIDAS) | electronic signature | 
+| [elektronisk dokument](eIDAS#elektronisk-dokument) | | [eIDAS](eIDAS) | electronic document | 
+| [elektronisk signatur](eIDAS#elektronisk-signatur) | [elektronisk underskrift](eIDAS#elektronisk-underskrift) | [eIDAS](eIDAS) | electronic signature | 
 | [elektronisk stämpel](eIDAS#elektronisk-stämpel) | | [eIDAS](eIDAS) | electronic seal | 
 | [elektronisk tidsstämpel](eIDAS#elektronisk-tidsstämpel) | | [eIDAS](eIDAS) | electronic time stamp | 
-| [elektronisk underskrift](eIDAS#elektronisk-underskrift) | | [eIDAS](eIDAS) | electronic signature | [elektronisk signatur](eIDAS#elektronisk-signatur)
+| [elektronisk underskrift](eIDAS#elektronisk-underskrift) | [elektronisk signatur](eIDAS#elektronisk-signatur) | [eIDAS](eIDAS) | electronic signature | [elektronisk signatur](eIDAS#elektronisk-signatur)
 | [kommandotolksgränssnitt](cli) | CLI, CUI  | användargränssnitt, API | Command-Line Interface, Command-line Language Interpreter | 
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol | 
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature | 
