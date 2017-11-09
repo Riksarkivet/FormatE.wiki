@@ -7,7 +7,8 @@ PKI (Public Key Infrastructure) eller "öppna nyckelsystemet" är ett system som
 * bestämt certifikatformat,
 * samt, användarnas tillit till certifikatutfärdaren.
 
-> Prop. 1999/2000:117 s. 22. <br/>
+> Prop. 1999/2000:117 s. 22.
+
 > Digital Signatures [2002] s. 53:1.
 
 En PKI namnges efter tillitsmodellen för att organisera certifikatutfärdare, exempelvis, [hierar­k­isk PKI](#hierarkiskt), [kors-certifikation PKI](#korsvist), [mesh PKI](#mesh), [bro PKI](#bro).
@@ -22,7 +23,8 @@ Ett certifieringsorgan kan erbjuda "arkivering" av nycklar i syfte att återstä
 # Attributauktoritet
 En attributauktoritet (AA - Attribute Authority) utställer attributcertifikat som binder en eller flera attribut till en identitet. Attributen certifierar identitetens behörighet. Detta kan exempelvis vara den funktion eller roll som identiteten har i en organisation med den juridiska behörighet som tillåter att en juridisk hand­ling eller åtgärd kan vidtas, såsom fullmakt att binda organisation till ett avtal. Attributs­auktoriteter upprättas vanligtvis inom organisationer, vilka bäst vet varje individs behörighet inom organisationen. Attributscertifikat kan också ha korta giltighetsperioder, exempelvis vara giltig en­d­ast för en dag.
 
-> ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.3.4.<br/>
+> ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.3.4.
+
 > ETSI TS 101 903 V1.4.2 (2010-12) a. 7.2.8.
 
 # Certifikat
@@ -70,7 +72,8 @@ En förteckning över återkallade certifikat (CRL - Certificate Revo­ca­tion 
 
 En förteckning över återkallade certifikat upprätthålls av en certifikatutfärdare efter att certi­fikatet antingen markerats som ogiltigt i eller borttagits från platsen där certifikaten för­varats. Problemet är att förteckningarna publiceras inom specifika intervaller, och ett nyckelpar som inte längre är tillförlitlig är fortfarande i "giltig" tills förteckningen uppdaterats.
 
-> Digital Signatures [2002] s. 82:3. Protokoll har föreslagits för att möjliggöra förfrågningar om ett certifikats status: [OCSP (Online Certificate Status Protocol)](#uppkopplat-certifikatstatusprotokoll) i RFC 2560, och SCVP (Simple Certificate Validation Protocol).<br/>
+> Digital Signatures [2002] s. 82:3. Protokoll har föreslagits för att möjliggöra förfrågningar om ett certifikats status: [OCSP (Online Certificate Status Protocol)](#uppkopplat-certifikatstatusprotokoll) i RFC 2560, och SCVP (Simple Certificate Validation Protocol).
+
 > S.ä. ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.1.1.
 
 # Hemliga nycklar
@@ -99,7 +102,8 @@ Ett certifikat som är "roaming" (Roaming Credentials) lagras krypterat på en c
 # Tidstämpelsauktoritet
 En tidstämpelsauktoritet är en pålitlig källa som kan förse ett givet hashvärde med en tid­stäm­p­el. En tidstämpel består av ett signerat information med det hashvärdet som signerats [stäm­plats], vem som har utfört signeringen [tidstämplingen] av hashvärdet, och tidpunkten för stämpeln. Detta bevisar att det tidstämplade informationen existerade före tidpunkten för stämpling.
 
-> ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.3. <br/>
+> ETSI TS 101 733 V2.2.1 (2013-04) b. C, a. C.4.3.
+
 > ETSI TS 101 903 v1.4.2 (2010-12) a. 7.1.4.
 
 # Tillitsmodeller
