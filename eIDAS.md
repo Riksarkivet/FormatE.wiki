@@ -19,12 +19,22 @@ Det tidigare gällande *Europaparlamentets och rådets direktiv 1999/93/EG av de
 
 I förordning (EU) nr 910/2014 används numera uttrycket [elektroniska underskrifter](#elektronisk-underskrift) istället för elektroniska signaturer i den svenska författningstexten.
 # Elektronisk stämpel
+En elektronisk stämpel är definierad i förordning (EU) nr 910/2014 som en metod för att säkerställa dataintegriteten och ursprunget av en elektronisk stämplad uppgift (art. 3.26).
+
 ## Historik
 Under tiden den rättsliga definitionen av [elektronisk signatur](#elektronisk-signatur) var gällande användes "elektronisk stämpel" som en motsvarighet till en [elektronisk underskrift](#historik-1), vilket under denna tid åsyftade en "avancerad elek­tronisk signatur". Skillnaden mellan en "avancerad elek­tronisk signatur" och "elektronisk stämpel" var att en elektronisk stämpel kunde använd­as av en juridisk person. En "elektronisk stämpel" var tekniskt en [elektronisk signatur](#elektronisk-signatur) men implementerad så att signaturen uppnådde samma nivå som kraven som ställdes på en "avancerad elek­tro­nisk signatur". Anledningen för denna tekniska konstruktion var att en elektronisk signatur kunde användas av en fysisk såväl som en juridisk person, medan avancerade och kvalificerade elektroniska sig­na­tu­rer enbart kunde användas av en fysisk person.
+
+## Avancerad elektronisk stämpel
+En avancerad elektronisk stämpel är en [elektronisk stämpel](#elektronisk-stämpel) (art. 3.26) som är knuten uteslutande till skaparen av stämpeln (art. 36.a) och kan identifiera skaparen av stämpeln (art. 36.b), 
+*skapat på grundval av uppgifter för skapande av elektroniska stämplar som stämpelns skapare med hög grad av tillförlitlighet under sin kontroll kan använda för skapande av elektroniska stämplar* (art. 36.c) och *kopplad till de uppgifter den avser på ett sådant sätt att alla efterföljande ändringar av uppgifterna kan upptäckas* (art. 36.d). Skapare av stämpeln ska vara en juridisk person (art. 3.24).
+
+## Kvalificerad elektronisk stämpel (art. 3.27, 3.32, bilaga 2) är en [avancerad elektronisk stämpel](avancerad-elektronisk-stämpel) men med ytterligare krav på hur stämpeln framställs (art. 3.32, bilaga 2) samt vara baserat på en [kvalificerad certifikat](#kvalificerad -certifikat) för elektroniska stämplar (art. 3.30, 3.29, bilaga 3).
+
 # Elektronisk tidsstämpel
 
 # Elektronisk underskrift
 En elektronisk underskrift är definierad i förordning (EU) nr 910/2014 som *uppgifter i elektronisk form som är fogade till eller logiskt knutna till andra uppgifter i elektronisk form och som används av undertecknaren för att skriva under.* (art. 3.10).
+
 ## Historik
 Under tiden den rättsliga definitionen av [elektronisk signatur](#elektronisk-signatur) var gällande användes "elektronisk underskrift" som en motsvarighet till en "avan­cer­a­d elektronisk signa­tur". Syftet var att undvika förväxlingen mellan el­ek­troniska signaturer och kvalificerade elek­tro­niska signaturer vid tolkningen av lag­stift­ningen.
 
@@ -34,9 +44,11 @@ I E-legitimationsnämndens modellbeskrivning av **Svensk e-legitimation** (20120
 > Svensk e-legitimation s. 5:2
 
 > Jfr SOU 2010:104 b. 10 a. 7, i för­arbe­t­en och lagkommentarer framkom en liknande uppfattning, *"att en underskrift ska vara elek­tron­isk"* hade tolkats [felaktigt] som om att det *måste* ha varit en kvali­fi­ce­r­ad elektronisk signatur.
+
 ## Avancerad elektronisk underskrift
 En avancerad elektronisk underskrift är en [elektronisk underskrift](#elektronisk-underskrift) (art. 3.11) som är unikt knuten till en undertecknare (art. 26.a) och kan identifiera undertecknaren (art. 26.b), samt *skapad på grundval av uppgifter för skapande av elektroniska underskrifter som undertecknaren med hög grad av tillförlitlighet kan använda uteslutande under sin egen kontroll* och *kopplad till de uppgifter som den används för att underteckna på ett sådant sätt att alla efterföljande ändringar av uppgifterna kan upptäckas* (art. 26.d).
+
 ## Kvalificerad elektronisk underskrift
-En kvalificerad underskrift är en [avancerad elek­tro­nisk underskrift](#avancerad-elektronisk-underskrift) (art. 3.12) men med ytterligare krav på hur underskriften framställs (art. 3.23, bilaga 2) samt ska vara baserad på ett [kvalificerad certifikat](#kvalificerad-certifikat) för elektroniska underskrifter (art. 3.15, 3.14).
+En kvalificerad underskrift är en [avancerad elek­tro­nisk underskrift](#avancerad-elektronisk-underskrift) (art. 3.12) men med ytterligare krav på hur underskriften framställs (art. 3.23, bilaga 2) samt ska vara baserad på en [kvalificerad certifikat](#kvalificerad-certifikat) för elektroniska underskrifter (art. 3.15, 3.14).
 # PAdES
 # XAdES
