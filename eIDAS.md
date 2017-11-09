@@ -3,7 +3,10 @@ Förkortningen eIDAS refererar till *Europaparlamentets och rådets förordning 
 
 Syftet här är inte att redogöra förordningen. På denna sida återfinns istället en överblick av relevanta definitioner i jämförelse med datatekniska uttryck för att tydliggöra och avgränsa innebörden av termer och begrepp.
 
-# CAdES
+# Avancerad Elektronisk Underskrift
+## CAdES
+## PAdES
+## XAdES
 # Certifikat
 Ett certifikat är *ett elektroniskt intyg som kopplar valideringsuppgifter för en elektronisk underskrift till en fysisk person och bekräftar åtminstone namnet eller pseudonymen på den personen* (art. 3.14), eller för elektroniska stämplar, *till en juridisk person och bekräftar namnet på den personen* (art. 3.29).
 
@@ -51,5 +54,3 @@ En avancerad elektronisk underskrift är en [elektronisk underskrift](#elektroni
 
 ## Kvalificerad elektronisk underskrift
 En kvalificerad underskrift är en [avancerad elek­tro­nisk underskrift](#avancerad-elektronisk-underskrift) (art. 3.12) men med ytterligare krav på hur underskriften framställs (art. 3.23, bilaga 2) samt ska vara baserad på en [kvalificerad certifikat](#kvalificerad-certifikat) för elektroniska underskrifter (art. 3.15, 3.14).
-# PAdES
-# XAdES
