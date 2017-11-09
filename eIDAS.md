@@ -31,7 +31,8 @@ Under tiden den rättsliga definitionen av [elektronisk signatur](#elektronisk-s
 I RSV M 2003:24 (Grundläggande riktlinjer för myndigheternas användning av e-legitima­tion­er och elek­troniska underskrifter) var "elektronisk underskrift" definierad som en [synonym till] "avan­­cerad elek­tronisk signatur", medan "kvalificerad elektronisk signatur" tillämpades i sin ur­spr­­ungliga be­mär­kelse. Detta kan jämföras med hur riktlinjen definierade en elektronisk signatur: "En digital namn­teckning som inte behöver uppfylla myndigheternas krav på elektronisk under­­skrift".
 
 I E-legitimationsnämndens modellbeskrivning av **Svensk e-legitimation** (20120409) användes "elektronisk underskrift" istället för "elektroni­ska signatur" i enlighet med SAMSET-projektets slutsatser om förväxlings­risken med andra typer av signaturer.
-> Svensk e-legitimation s. 5:2<br/>
+> Svensk e-legitimation s. 5:2
+
 > Jfr SOU 2010:104 b. 10 a. 7, i för­arbe­t­en och lagkommentarer framkom en liknande uppfattning, *"att en underskrift ska vara elek­tron­isk"* hade tolkats [felaktigt] som om att det *måste* ha varit en kvali­fi­ce­r­ad elektronisk signatur.
 ## Avancerad elektronisk underskrift
 En avancerad elektronisk underskrift (art. 3.11) ska vara unikt knuten till (art. 26.a) och kunna identifiera undertecknaren (art. 26.b), samt *skapad på grundval av uppgifter för skapande av elektroniska underskrifter som undertecknaren med hög grad av tillförlitlighet kan använda uteslutande under sin egen kontroll* och *kopplad till de uppgifter som den används för att underteckna på ett sådant sätt att alla efterföljande ändringar av uppgifterna kan upptäckas* (art. 26.d).
