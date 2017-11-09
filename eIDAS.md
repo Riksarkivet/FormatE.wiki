@@ -22,7 +22,10 @@ Ett elektroniskt dokument är ett *innehåll lagrat i elektronisk form, i synner
 # Elektronisk signatur
 Det tidigare gällande *Europaparlamentets och rådets direktiv 1999/93/EG av den 13 december 1999 om ett gemenskapsramverk för elektroniska signaturer*, och den svenska implementeringen av dir­ek­tivet, *lag (2000:832) om kvalificerade elektroniska signaturer*, använde uttrycket "elektroniska sig­naturer" för den formella benämningen till motsvarigheten av "egenhändig underskrift" i en dato­riserad miljö.
 
+En elektronisk signatur tolkades mot då gällande rätt innefatta alla förfaranden som en utställare kunde använda för att elektroniskt ange sin signatur; allt från att skriva sitt namn i anslutning till en text såsom ett e-post-meddelande eller annat dokument, till att använda kryptografiska teknologier såsom asymmetriska nycklar.
+
 I förordning (EU) nr 910/2014 används numera uttrycket [elektroniska underskrifter](#elektronisk-underskrift) istället för elektroniska signaturer i den svenska författningstexten.
+
 # Elektronisk stämpel
 En elektronisk stämpel är definierad i förordning (EU) nr 910/2014 som en metod för att säkerställa dataintegriteten och ursprunget av en elektronisk stämplad uppgift (art. 3.26).
 
