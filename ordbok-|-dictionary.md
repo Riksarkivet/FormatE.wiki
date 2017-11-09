@@ -8,12 +8,14 @@
 | [hashvärde](hashvärde) | kondensat | | digests, hash, hash value, hash code | 
 | CUI | [CLI](cli) | användargränssnitt | Command-line User Interface, Console User Interface, Character User Interface | 
 | [CAdES](eIDAS#cades) | | [eIDAS](eIDAS) | CMS Adv­an­ced Electronic Signature | 
+| [certifikat](PKI#certifikat) | | [PKI](PKI) | certificate | 
+| [certifikat](eIDAS#certifikat) | | [eIDAS](eIDAS) | certificate | 
 | [digital signatur](digital-signatur) | | | digital signature | 
 | digital stämpel | | | digital stamp | 
 | [elektronisk signatur](eIDAS#elektronisk-signatur) | | [eIDAS](eIDAS) | electronic signature | 
 | [elektronisk stämpel](eIDAS#elektronisk-stämpel) | | [eIDAS](eIDAS) | electronic seal | 
 | [elektronisk tidsstämpel](eIDAS#elektronisk-tidsstämpel) | | [eIDAS](eIDAS) | electronic time stamp | 
-| [elektronisk underskrift](eIDAS#elektronisk-underskrift) | | [eIDAS](eIDAS) | electronic signature | 
+| [elektronisk underskrift](eIDAS#elektronisk-underskrift) | | [eIDAS](eIDAS) | electronic signature | [elektronisk signatur](eIDAS#elektronisk-signatur)
 | [kommandotolksgränssnitt](cli) | CLI, CUI  | användargränssnitt, API | Command-Line Interface, Command-line Language Interpreter | 
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol | 
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature | 
