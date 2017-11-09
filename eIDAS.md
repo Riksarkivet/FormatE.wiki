@@ -28,7 +28,8 @@ Under tiden den rättsliga definitionen av [elektronisk signatur](#elektronisk-s
 En avancerad elektronisk stämpel är en [elektronisk stämpel](#elektronisk-stämpel) (art. 3.26) som är knuten uteslutande till skaparen av stämpeln (art. 36.a) och kan identifiera skaparen av stämpeln (art. 36.b), 
 *skapat på grundval av uppgifter för skapande av elektroniska stämplar som stämpelns skapare med hög grad av tillförlitlighet under sin kontroll kan använda för skapande av elektroniska stämplar* (art. 36.c) och *kopplad till de uppgifter den avser på ett sådant sätt att alla efterföljande ändringar av uppgifterna kan upptäckas* (art. 36.d). Skapare av stämpeln ska vara en juridisk person (art. 3.24).
 
-## Kvalificerad elektronisk stämpel (art. 3.27, 3.32, bilaga 2) är en [avancerad elektronisk stämpel](avancerad-elektronisk-stämpel) men med ytterligare krav på hur stämpeln framställs (art. 3.32, bilaga 2) samt vara baserat på en [kvalificerad certifikat](#kvalificerad -certifikat) för elektroniska stämplar (art. 3.30, 3.29, bilaga 3).
+## Kvalificerad elektronisk stämpel
+En kvalificerad elektronisk stämpel är en [avancerad elektronisk stämpel](avancerad-elektronisk-stämpel) (art. 3.27, 3.32, bilaga 2) men med ytterligare krav på hur stämpeln framställs (art. 3.32, bilaga 2) samt vara baserad på en [kvalificerad certifikat](#kvalificerad -certifikat) för elektroniska stämplar (art. 3.30, 3.29, bilaga 3).
 
 # Elektronisk tidsstämpel
 
