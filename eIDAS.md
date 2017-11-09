@@ -23,10 +23,12 @@ I förordning (EU) nr 910/2014 används numera uttrycket [elektroniska underskri
 # Elektronisk underskrift
 En elektronisk underskrift är definierad i förordning (EU) nr 910/2014 som *uppgifter i elektronisk form som är fogade till eller logiskt knutna till andra uppgifter i elektronisk form och som används av undertecknaren för att skriva under.* (art. 3.10).
 ## Historik
-Under tiden den rättsliga definitionen av [elektronisk signatur](#elektronisk-signatur var gällande användes "elektronisk underskrift" som en motsvarighet till en "avan­cer­a­d elektronisk signa­tur". Syftet var att undvika förväxlingen mellan el­ek­troniska signaturer och kvalificerade elek­tro­niska signaturer vid tolkningen av lag­stift­ningen.
+Under tiden den rättsliga definitionen av [elektronisk signatur](#elektronisk-signatur) var gällande användes "elektronisk underskrift" som en motsvarighet till en "avan­cer­a­d elektronisk signa­tur". Syftet var att undvika förväxlingen mellan el­ek­troniska signaturer och kvalificerade elek­tro­niska signaturer vid tolkningen av lag­stift­ningen.
 
 I RSV M 2003:24 (Grundläggande riktlinjer för myndigheternas användning av e-legitima­tion­er och elek­troniska underskrifter) var "elektronisk underskrift" definierad som en [synonym till] "avan­­cerad elek­tronisk signatur", medan "kvalificerad elektronisk signatur" tillämpades i sin ur­spr­­ungliga be­mär­kelse. Detta kan jämföras med hur riktlinjen definierade en elektronisk signatur: "En digital namn­teckning som inte behöver uppfylla myndigheternas krav på elektronisk under­­skrift".
 
-I E-legitimationsnämndens modellbeskrivning av "Svensk e-legitimation" (20120409) användes "elektronisk underskrift" istället för "elektroni­ska signatur" i enlighet med SAMSET-projektets slutsatser om förväxlings­risken med andra typer av signaturer (Svensk e-legitimation s. 5:2; jfr SOU 2010:104 b. 10 a. 7, i för­arbe­t­en och lagkommentarer framkom en liknande uppfattning, *"att en underskrift ska vara elek­tron­isk"* hade tolkats [felaktigt] som om att det *måste* ha varit en kvali­fi­ce­r­ad elektronisk signatur).
+I E-legitimationsnämndens modellbeskrivning av **Svensk e-legitimation** (20120409) användes "elektronisk underskrift" istället för "elektroni­ska signatur" i enlighet med SAMSET-projektets slutsatser om förväxlings­risken med andra typer av signaturer.
+> Svensk e-legitimation s. 5:2<br/>
+> Jfr SOU 2010:104 b. 10 a. 7, i för­arbe­t­en och lagkommentarer framkom en liknande uppfattning, *"att en underskrift ska vara elek­tron­isk"* hade tolkats [felaktigt] som om att det *måste* ha varit en kvali­fi­ce­r­ad elektronisk signatur.
 # PAdES
 # XAdES
