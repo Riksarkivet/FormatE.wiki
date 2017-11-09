@@ -7,6 +7,8 @@ Syftet här är inte att redogöra förordningen. På denna sida återfinns ist�
 ## CAdES
 ## PAdES
 ## XAdES
+# Avancerad Underskriftsbehållare
+## ASiC
 # Certifikat
 Ett certifikat är *ett elektroniskt intyg som kopplar valideringsuppgifter för en elektronisk underskrift till en fysisk person och bekräftar åtminstone namnet eller pseudonymen på den personen* (art. 3.14), eller för elektroniska stämplar, *till en juridisk person och bekräftar namnet på den personen* (art. 3.29).
 
