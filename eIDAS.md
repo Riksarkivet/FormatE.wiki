@@ -15,10 +15,15 @@ Kvalificerade elektroniska underskrifter (art. 3.12) och stämplar (art. 3.27) s
 # Elektronisk dokument
 Ett elektroniskt dokument är ett *innehåll lagrat i elektronisk form, i synner­het som ljud-, bild- eller audiovisuell inspelning* (art. 3.35) med rättslig effekt i enlighet med art. 46.
 # Elektronisk signatur
-Det tidigare gällande *Europaparlamentets och rådets direktiv 1999/93/EG av den 13 december 1999 om ett gemenskapsramverk för elektroniska signaturer*, och den svenska implementeringen av dir­ek­tivet, *lag (2000:832) om kvalificerade elektroniska signaturer*, använde uttrycket **elektroniska sig­naturer** för den formella benämningen till motsvarigheten av "egenhändig underskrift" i en dato­riserad miljö.
+Det tidigare gällande *Europaparlamentets och rådets direktiv 1999/93/EG av den 13 december 1999 om ett gemenskapsramverk för elektroniska signaturer*, och den svenska implementeringen av dir­ek­tivet, *lag (2000:832) om kvalificerade elektroniska signaturer*, använde uttrycket "elektroniska sig­naturer" för den formella benämningen till motsvarigheten av "egenhändig underskrift" i en dato­riserad miljö.
 
 I förordning (EU) nr 910/2014 används numera uttrycket [elektroniska underskrifter](#elektronisk-underskrift) istället för elektroniska signaturer i den svenska författningstexten.
 # Elektronisk stämpel
+## Historik
+Under tiden den rättsliga definitionen av [elektronisk signatur](#elektronisk-signatur) var gällande användes "elektronisk stämpel" som en motsvarighet till en [elektronisk underskrift]() (det vill säga, en avancerad elek­tronisk signatur), men som kunde använd­as av en juridisk person, eftersom den tekniska im­ple­men­teringen av signaturen uppnådde samma nivå som kraven som ställdes på en ”avancerad elek­tro­nisk signatur”
+
+Medan en elektronisk signatur kunde ha använts av en fysisk såväl som en juridisk person, kunde avancerade och kvalificerade elektroniska sig­na­tu­rer enbart användas av en fysisk person. Detta medförde att uttrycket avancerad elektronisk stäm­pel infördes, vilket skulle ha motsvarat en ”elektronisk underskrift” (det vill säga, en avancerad elek­tronisk signatur), men som kunde använd­as av en juridisk person, eftersom den tekniska im­ple­men­teringen av signaturen uppnådde samma nivå som kraven som ställdes på en ”avancerad elek­tro­nisk signatur”.
+
 # Elektronisk tidsstämpel
 # Elektronisk underskrift
 En elektronisk underskrift är definierad i förordning (EU) nr 910/2014 som *uppgifter i elektronisk form som är fogade till eller logiskt knutna till andra uppgifter i elektronisk form och som används av undertecknaren för att skriva under.* (art. 3.10).
