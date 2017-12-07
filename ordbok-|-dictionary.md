@@ -10,8 +10,8 @@
 | [hashvärde](hashvärde) | kondensat | | digests, hash, hash value, hash code | 
 | CUI | [CLI](cli) | användargränssnitt | Command-line User Interface, Console User Interface, Character User Interface | 
 | [CAdES](eIDAS#cades) | | [eIDAS](eIDAS) | CMS Adv­an­ced Electronic Signature | 
-| [digitala] certifikat | | [PKI](PKI),  [PGP](PGP) | certificate | 
-| [elektroniska] [certifikat](eIDAS#certifikat) | | [eIDAS](eIDAS) | certificate | 
+| [digital] certifikat | | [PKI](PKI),  [PGP](PGP) | certificate | 
+| [elektronisk] [certifikat](eIDAS#certifikat) | | [eIDAS](eIDAS) | certificate | 
 | [digital signatur](digital-signatur) | | | digital signature | 
 | digital stämpel | | | digital stamp | 
 | digital underskrift | | | Inte vanligt, om ens förekommande, i svenska källor. | 
