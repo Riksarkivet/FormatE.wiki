@@ -1,0 +1,34 @@
+{|
+!Led!!Vad är syftet?!!Teknisk åtgärd!!Rättsligt begrepp
+|-
+| 1
+| Visa vem som är utställaren.
+| * text
+* digital signatur
+| Elektronisk underskrift
+|-
+| 2
+| Visa att information inte har förändrats sedan framställning.
+|
+|
+|-
+| 3
+| Visa att utställaren är utställd fysisk eller juridisk person.
+|
+|
+|-
+| 4
+| Visa att utfärdandet av utställd fysisk eller juridisk är tillförlitligt.
+|
+|
+|-
+| 5
+| Visa att en eller flera föregående led är tillförlitliga.
+|
+|
+|-
+| 6
+| Visa att en eller flera föregående led är tillförlitliga över tid?
+|
+|
+|}
