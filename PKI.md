@@ -28,7 +28,10 @@ En attributauktoritet (AA - Attribute Authority) utställer attributcertifikat s
 > ETSI TS 101 903 V1.4.2 (2010-12) a. 7.2.8.
 
 # Certifikat
-Ett certifikat associerar en fysisk eller juridisk person med ett nyckelpar. Certifikatet intygar att en digital signatur har framställts av ett nyckelpar som tillhör en specifik fysiska eller juridiska person, vanligtvis samma person som är utställt i signaturen.
+Ett certifikat kan tekniskt särskiljas som ett "digitalt certifikat" jämfört med "certifikat" i ett rättsligt certifikat; [elektroniska certifikat](eIDAS#certifikat). Ett digitalt certifikat kan användas för identifiering eller [digital signering](#digital-signatur).
+
+## Digital signatur
+Ett certifikat för en digital signatur associerar en fysisk eller juridisk person med ett nyckelpar. Certifikatet intygar att en digital signatur har framställts av ett nyckelpar som tillhör en specifik fysiska eller juridiska person, vanligtvis samma person som är utställt i signaturen.
 
 Varje nyckelpar är unikt men tekniskt inte sammankopplat till någon särskild identitet. En mottagare som antingen inte har ett certifikat eller ett certifikat som inte är giltigt kan inte med säkerhet bedöma att signaturen har framställts av ett nyckelpar som tillhör sändaren. Vem som helst kan generera ett nyckelpar och hävda att den tillhör någon annan. Mottagaren behöver således verifiera att signaturen tillhör rätt utställare; vems nyckelpar har använts för att framställa en digital signatur?
 
