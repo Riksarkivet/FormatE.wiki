@@ -1,6 +1,7 @@
 | uttryck                        | synonym | kontext  | engelska 
 | ------------------------------ | ------- | ---------| --------
 | [AA](PKI#attributauktoritet) | | [PKI](PKI) | Attribute Authority
+| Ankomststämpel | | Arkivrätt | 
 | [ASiC](eIDAS#ASiC) | | [eIDAS](eIDAS) | Associated Signature Containers
 | [autentisering](eIDAS#autentisering) |  | [eIDAS](eIDAS) | authentication
 | [CARL](PKI#förteckning-över-återkallade-certifieringsutfärdare) | | [PKI](PKI) | Certifi­ca­te Authority Revocation List
