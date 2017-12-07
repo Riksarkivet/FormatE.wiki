@@ -51,7 +51,6 @@ En kvalificerad elektronisk tidsstämpling är en [elektronisk tidsstämpel](#el
 En elektronisk underskrift är definierad i förordning (EU) nr 910/2014 som *uppgifter i elektronisk form som är fogade till eller logiskt knutna till andra uppgifter i elektronisk form och som används av undertecknaren för att skriva under.* (art. 3.10).
 
 Det bör noteras att elektronisk identifiering har definierats i förordningen som *"en process inom vilken personidentifieringsuppgifter i elektronisk form, som unikt avser en fysisk eller juridisk person eller en fysisk person som företräder en juridisk person, används."* (art. 3.1).
-
 ## Historik
 Under tiden den rättsliga definitionen av [elektronisk signatur](#elektronisk-signatur) var gällande användes "elektronisk underskrift" som en motsvarighet till en "avan­cer­a­d elektronisk signa­tur". Syftet var att undvika förväxlingen mellan el­ek­troniska signaturer och kvalificerade elek­tro­niska signaturer vid tolkningen av lag­stift­ningen.
 
