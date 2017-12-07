@@ -1,7 +1,7 @@
 # Inledning
 Förkortningen eIDAS refererar till *Europaparlamentets och rådets förordning (EU) nr 910/2014 av den 23 juli 2014 om elektronisk identifiering och betrodda tjänster för elektroniska transaktioner på den inre marknaden och om upphävande av direktiv 1999/93/EG* [förordning (EU) nr 910/2014]. Förordningen och till den utfärdade genomförandeakter reglerar bland annat [elektronisk stämpel](#elektronisk-stämpel), [elektronisk tidsstämpel](#elektronisk-tidsstämpel), [elektronisk underskrift](#elektronisk-underskrift).
 
-Syftet här är inte att redogöra förordningen. På denna sida återfinns istället en överblick av relevanta definitioner i jämförelse med data- och informationstekniska uttryck för att tydliggöra och avgränsa innebörden av termer och begrepp.
+Syftet här är inte att redogöra förordningen. På denna sida återfinns istället en överblick av relevanta definitioner för att tydliggöra och avgränsa innebörden av termer och begrepp [i jämförelse med data- och informationstekniska uttryck](digitala-signaturer-och-elektroniska-underskrifter).
 
 # Autentisering
 Förordningen definierar autentisering som *en elektronisk process som gör det möjligt att bekräfta den elektroniska identifieringen för en fysisk eller juridisk person, eller ursprunget för och integriteten hos uppgifter i elektronisk form.* (art. 3.5).
