@@ -3,6 +3,8 @@ Förkortningen eIDAS refererar till *Europaparlamentets och rådets förordning 
 
 Syftet här är inte att redogöra förordningen. På denna sida återfinns istället en överblick av relevanta definitioner i jämförelse med data- och informationstekniska uttryck för att tydliggöra och avgränsa innebörden av termer och begrepp.
 
+# Autentisering
+Förordningen definierar autentisering som *en elektronisk process som gör det möjligt att bekräfta den elektroniska identifieringen för en fysisk eller juridisk person, eller ursprunget för och integriteten hos uppgifter i elektronisk form.* (art. 3.5).
 # Avancerad Elektronisk Underskrift
 ## CAdES
 ## PAdES
