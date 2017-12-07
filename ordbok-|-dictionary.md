@@ -2,6 +2,7 @@
 | ------------------------------ | ------- | ---------| ------------- | -------- 
 | [AA](PKI#attributauktoritet) | | [PKI](PKI) | Attribute Authority | 
 | [ASiC](eIDAS#ASiC) | | [eIDAS](eIDAS) | Associated Signature Containers
+| [autentisering](#autentisering) |  | [eIDAS](eIDAS) | authentication |
 | [CARL](PKI#förteckning-över-återkallade-certifieringsutfärdare) | | [PKI](PKI) | Certifi­ca­te Authority Revocation List |
 | [CPS](PKI#certifieringsförfarande) | | [PKI](PKI) | Certification Practice Statement | 
 | [CRL](PKI#förteckning-över-återkallade-certifikat) | | [PKI](PKI) | Certificate Revo­ca­tion List | 
@@ -9,7 +10,7 @@
 | [hashvärde](hashvärde) | kondensat | | digests, hash, hash value, hash code | 
 | CUI | [CLI](cli) | användargränssnitt | Command-line User Interface, Console User Interface, Character User Interface | 
 | [CAdES](eIDAS#cades) | | [eIDAS](eIDAS) | CMS Adv­an­ced Electronic Signature | 
-| [digitala] [certifikat](PKI#certifikat) | | [PKI](PKI),  [PGP](PGP) | certificate | 
+| [digitala] certifikat | | [PKI](PKI),  [PGP](PGP) | certificate | 
 | [elektroniska] [certifikat](eIDAS#certifikat) | | [eIDAS](eIDAS) | certificate | 
 | [digital signatur](digital-signatur) | | | digital signature | 
 | digital stämpel | | | digital stamp | 
