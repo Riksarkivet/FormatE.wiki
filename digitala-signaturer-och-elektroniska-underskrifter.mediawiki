@@ -5,13 +5,14 @@
 | Visa vem som är utställaren.
 | *text
 *digital signatur
-| Elektronisk underskrift
+| *Elektronisk underskrift
 |-
 | 2
 | Visa att information inte har förändrats sedan framställning.
 | *Kontrollsumma, loggar, spårbarhet?
 * Digital signatur
-| Elektronisk underskrift
+| *Elektronisk underskrift
+*Elektronisk stämpel
 |-
 | 3
 | Visa att utställaren är utställd fysisk eller juridisk person.
