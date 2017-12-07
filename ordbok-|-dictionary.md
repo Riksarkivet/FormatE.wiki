@@ -14,7 +14,7 @@
 | [elektroniska] [certifikat](eIDAS#certifikat) | | [eIDAS](eIDAS) | certificate | 
 | [digital signatur](digital-signatur) | | | digital signature | 
 | digital stämpel | | | digital stamp | 
-| digital underskrifter | | | Inte vanligt, om ens förekommande, i svenska källor. | 
+| digital underskrift | | | Inte vanligt, om ens förekommande, i svenska källor. | 
 | [elektronisk dokument](eIDAS#elektronisk-dokument) | | [eIDAS](eIDAS) | electronic document | 
 | [elektronisk signatur](eIDAS#elektronisk-signatur) | [elektronisk underskrift](eIDAS#elektronisk-underskrift) | [eIDAS](eIDAS) | electronic signature | 
 | [elektronisk stämpel](eIDAS#elektronisk-stämpel) | | [eIDAS](eIDAS) | electronic seal | 
