@@ -2,7 +2,7 @@
 | ------------------------------ | ------- | ---------| ------------- | -------- 
 | [AA](PKI#attributauktoritet) | | [PKI](PKI) | Attribute Authority | 
 | [ASiC](eIDAS#ASiC) | | [eIDAS](eIDAS) | Associated Signature Containers
-| [autentisering](#autentisering) |  | [eIDAS](eIDAS) | authentication |
+| [autentisering](eIDAS#autentisering) |  | [eIDAS](eIDAS) | authentication |
 | [CARL](PKI#förteckning-över-återkallade-certifieringsutfärdare) | | [PKI](PKI) | Certifi­ca­te Authority Revocation List |
 | [CPS](PKI#certifieringsförfarande) | | [PKI](PKI) | Certification Practice Statement | 
 | [CRL](PKI#förteckning-över-återkallade-certifikat) | | [PKI](PKI) | Certificate Revo­ca­tion List | 
