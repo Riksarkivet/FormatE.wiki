@@ -3,32 +3,46 @@
 |-
 | 1
 | Visa vem som är utställaren.
-| * text
-* digital signatur
+| *text
+*digital signatur
 | Elektronisk underskrift
 |-
 | 2
 | Visa att information inte har förändrats sedan framställning.
-|
-|
+| *Kontrollsumma, loggar, spårbarhet?
+* Digital signatur
+| Elektronisk underskrift
 |-
 | 3
 | Visa att utställaren är utställd fysisk eller juridisk person.
-|
-|
+| *Systematiska åtgärder eller säkerhetsåtgärder, såsom behörighetskontroller?
+*Certifikat
+| * Avancerad elektronisk underskrift
+** Godtar rätten "Web Of Trust"?
+* Kvalificerad elektronisk underskrift
+** Kvalificerad tillhandahållare av betrodda tjänster
 |-
 | 4
 | Visa att utfärdandet av utställd fysisk eller juridisk är tillförlitligt.
-|
-|
+| *Systematiska åtgärder eller säkerhetsåtgärder, såsom "säkerhetsrutiner". 
+*Certifikatutfärdarens certifikat
+|*Avancerad elektronisk underskrift
+**Godtar rätten "PKI" (bygger på certifikatutfärdare)?
+** Godtar rätten "Web Of Trust" (har inga certifikatutfärdare, men tillämpar andra rutiner)?
+*Kvalificerad elektronisk underskrift
+** Kvalificerad tillhandahållare av betrodda tjänster
 |-
 | 5
 | Visa att en eller flera föregående led är tillförlitliga.
-|
-|
+| *Systematiska åtgärder eller säkerhetsåtgärder...
+* Tidsstämpling
+| *Elektronisk tidsstämpel
+*Kvalificerad elektronisk tidsstämpling
 |-
 | 6
 | Visa att en eller flera föregående led är tillförlitliga över tid?
-|
-|
+| *Systematiska åtgärder eller säkerhetsåtgärder...
+*Rekursiv tidsstämpling
+| *Bevarandetjänster för elektroniska underskrifter
+*Kvalificerad tjänst för bevarande av Kvalificerade elektroniska underskrifter 
 |}
