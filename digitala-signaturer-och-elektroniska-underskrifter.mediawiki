@@ -19,18 +19,18 @@
 | * Systematiska åtgärder eller säkerhetsåtgärder, såsom behörighetskontroller.
 * certifikat
 | * [[eIDAS#avancerad-elektronisk-underskrift|avancerad elektronisk underskrift]]
-** Skulle en domstol godta de tekniska åtgärderna, exempelvis [[Web Of Trust]]?
+** Skulle en domstol godta de tekniska åtgärderna för att verifiera en fysisk person?
 * [[eIDAS#kvalificerad-elektronisk-underskrift|kvalificerad elektronisk underskrift]]
 ** kvalificerad tillhandahållare av betrodda tjänster
 |-
 | 4
 | Visa att utfärdandet av utställd fysisk eller juridisk är tillförlitligt.
-| * Systematiska åtgärder eller säkerhetsåtgärder, såsom "säkerhetsrutiner". 
-* certifikatutfärdarens certifikat
+| * Systematiska åtgärder eller säkerhetsåtgärder, såsom säkerhetsrutiner.
+* [[PKI#tillitsmodeller|certifikatutfärdarens certifikat]]
 |* [[eIDAS#avancerad-elektronisk-underskrift|avancerad elektronisk underskrift]]
 ** Skulle en domstol godta rutinerna för att verifiera fysisk person?, exempelvis,
-** [[PKI]] -- bygger på centrala certifikatutfärdare med särskilda säkerhetspolicyer,
-** [[Web Of Trust]] -- har inga certifikatutfärdare, men tillämpar andra rutiner.
+*** [[PKI]] -- bygger på centrala certifikatutfärdare med särskilda säkerhetspolicyer,
+*** [[Web Of Trust]] -- har inga certifikatutfärdare, men tillämpar andra säkerhetsrutiner.
 * [[eIDAS#kvalificerad-elektronisk-underskrift|kvalificerad elektronisk underskrift]]
 ** kvalificerad tillhandahållare av betrodda tjänster
 |-
