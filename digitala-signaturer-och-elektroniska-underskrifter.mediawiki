@@ -4,42 +4,42 @@
 | 1
 | Visa vem som är utställaren.
 | * text
-* digital signatur
-| * elektronisk underskrift
+* [[digital signatur]]
+| * [[eIDAS#elektronisk-underskrift|elektronisk underskrift]]
 |-
 | 2
 | Visa att information inte har förändrats sedan framställning.
 | * kontrollsumma, loggar, spårbarhet
-* digital signatur
-| * elektronisk underskrift
-* elektronisk stämpel
+* [[digital signatur]]
+| * [[eIDAS#elektronisk-underskrift|elektronisk underskrift]]
+* [[eIDAS#elektronisk-stämpel|elektronisk stämpel]]
 |-
 | 3
 | Visa att utställaren är utställd fysisk eller juridisk person.
 | * Systematiska åtgärder eller säkerhetsåtgärder, såsom behörighetskontroller.
 * certifikat
-| * avancerad elektronisk underskrift
-** Skulle en domstol godta de tekniska åtgärderna, exempelvis "Web Of Trust"?
-* kvalificerad elektronisk underskrift
+| * [[eIDAS#avancerad-elektronisk-underskrift|avancerad elektronisk underskrift]]
+** Skulle en domstol godta de tekniska åtgärderna, exempelvis [[Web Of Trust]]?
+* [[eIDAS#kvalificerad-elektronisk-underskrift|kvalificerad elektronisk underskrift]]
 ** kvalificerad tillhandahållare av betrodda tjänster
 |-
 | 4
 | Visa att utfärdandet av utställd fysisk eller juridisk är tillförlitligt.
 | * Systematiska åtgärder eller säkerhetsåtgärder, såsom "säkerhetsrutiner". 
 * certifikatutfärdarens certifikat
-|* avancerad elektronisk underskrift
+|* [[eIDAS#avancerad-elektronisk-underskrift|avancerad elektronisk underskrift]]
 ** Skulle en domstol godta rutinerna för att verifiera fysisk person?, exempelvis,
-** "PKI" -- bygger på centrala certifikatutfärdare med särskilda säkerhetspolicyer,
-** "Web Of Trust" -- har inga certifikatutfärdare, men tillämpar andra rutiner.
-* kvalificerad elektronisk underskrift
+** [[PKI]] -- bygger på centrala certifikatutfärdare med särskilda säkerhetspolicyer,
+** [[Web Of Trust]] -- har inga certifikatutfärdare, men tillämpar andra rutiner.
+* [[eIDAS#kvalificerad-elektronisk-underskrift|kvalificerad elektronisk underskrift]]
 ** kvalificerad tillhandahållare av betrodda tjänster
 |-
 | 5
 | Visa att en eller flera föregående led är tillförlitliga.
 | * Systematiska åtgärder eller säkerhetsåtgärder.
 * tidsstämpling
-| * elektronisk tidsstämpel
-* kvalificerad elektronisk tidsstämpling
+| * [[eIDAS#elektronisk-tidsstämpel|elektronisk tidsstämpel]]
+* [[eIDAS#kvalificerad-elektronisk-tidsstämpling|kvalificerad elektronisk tidsstämpling]]
 |-
 | 6
 | Visa att en eller flera föregående led är tillförlitliga över tid?
