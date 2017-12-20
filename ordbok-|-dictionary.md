@@ -9,7 +9,7 @@
 | [CRL](PKI#förteckning-över-återkallade-certifikat) | | [PKI](PKI) | Certificate Revo­ca­tion List
 | [filändelse](datafil#filändelse) | filsuffix  | filsystem | file extension
 | [hashvärde](hashvärde) | kondensat | | digests, hash, hash value, hash code
-| CUI | [CLI](cli) | användargränssnitt | Command-line User Interface, Console User Interface, Character User Interface
+| [CUI](cli) | [CLI](cli) | användargränssnitt | Command-line User Interface, Console User Interface, Character User Interface
 | [CAdES](eIDAS#cades) | | [eIDAS](eIDAS) | CMS Adv­an­ced Electronic Signature
 | [digital] certifikat | | [PKI](PKI),  [PGP](PGP) | certificate
 | [elektronisk] [certifikat](eIDAS#certifikat) | | [eIDAS](eIDAS) | certificate
@@ -22,7 +22,7 @@
 | [elektronisk tidsstämpel](eIDAS#elektronisk-tidsstämpel) | | [eIDAS](eIDAS) | electronic time stamp
 | [elektronisk underskrift](eIDAS#elektronisk-underskrift) | [elektronisk signatur](eIDAS#elektronisk-signatur) | [eIDAS](eIDAS) | electronic signature
 | [elektronisk underskrift](eIDAS#historik-1) | avan­cer­a­d elektronisk signa­tur | Svensk rätt fram tills [eIDAS](#eIDAS)
-| [kommandotolksgränssnitt](cli) | CLI, CUI  | användargränssnitt, API | Command-Line Interface, Command-line Language Interpreter
+| [kommandotolksgränssnitt](cli) | [CLI](cli), [CUI](cli)  | användargränssnitt, API | Command-Line Interface, Command-line Language Interpreter
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
