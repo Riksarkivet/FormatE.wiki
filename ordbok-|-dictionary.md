@@ -5,6 +5,7 @@
 | [ASiC](eIDAS#ASiC) | | [eIDAS](eIDAS) | Associated Signature Containers
 | [autentisering](eIDAS#autentisering) |  | [eIDAS](eIDAS) | authentication
 | [CARL](PKI#förteckning-över-återkallade-certifieringsutfärdare) | | [PKI](PKI) | Certifi­ca­te Authority Revocation List
+| [CLI](cli) | [kommandotolksgränssnitt](cli), [CUI](cli)  | användargränssnitt, API | Command-Line Interface, Command-line Language Interpreter
 | [CPS](PKI#certifieringsförfarande) | | [PKI](PKI) | Certification Practice Statement
 | [CRL](PKI#förteckning-över-återkallade-certifikat) | | [PKI](PKI) | Certificate Revo­ca­tion List
 | [filändelse](datafil#filändelse) | filsuffix  | filsystem | file extension
