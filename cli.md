@@ -3,7 +3,7 @@ Ett kommandotolksgränssnitt är en metod för att anropa ett pro­g­ram med te
 
 >Brian W. Kernighan, Rob Pike, The UNIX Programming Environment, Bell Laboratories Murray Hill, New Jersey, 1984, s. 94, "The shell is actually a programming language: ...", s. 99, "The UNIX shell isn't typical of command in­ter­preters: although it lets you run commands in the usual way, because it is a programming language it can ac­com­plish much more.", s. 100, "... [The C Shell] has less of the programming convenience; it is more an inter­ac­ti­ve command interpreter than a programming language. In particular, it is not possible to pipe into or out of control flow constructs.", s. 133, "Although most users think of the shell as an interactive command interpreter, it is really a programming language in which each statement runs a command. Because it must satisfy both the interactive and pro­gramming aspects of command execution, it is a strange language, shaped as much by history as by design.".
 
-> Hans Lunell, Datalogi – begreppen och tekniken, a. 6.2, Kommunikation med operativsystemet, Skalprogram, s. 119.
+> Hans Lunell, Datalogi – begreppen och tekniken, a. 6.2, Kommunikation med operativsystemet, Skalprogram, s. 119. Studentlitteratur 1994, Lund.
 
 <figure>
 <img title="Riksarkivtes logo"
