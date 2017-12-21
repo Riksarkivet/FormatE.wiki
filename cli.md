@@ -5,24 +5,13 @@ Ett kommandotolksgränssnitt är en metod för att anropa ett pro­g­ram med te
 
 > Hans Lunell, Datalogi – begreppen och tekniken, a. 6.2, Kommunikation med operativsystemet, Skalprogram, s. 119. Studentlitteratur 1994, Lund.
 
-<figure>
-<img title="example"
-     alt='Unix skalprogrammet "Bash" redo att tolka textkommandon i terminalemulatorn Konsole (2.13.2).'
-     src=".image/konsole_2.13.2_capture_terminal.png" align="center" width="100%" height="100%" />
-    <figcaption>Unix skalprogrammet <i>Bash</i> redo att tolka textkommandon i terminalemulatorn <i>Konsole</i> (2.13.2).</figcaption>
-</figure>
-<figure>
-<img title="example"
-     alt='Unix skalprogrammet "Bash" redo att tolka textkommandon i terminalemulatorn XTerm(297).'
-     src=".image/xterm_297_capture_terminal.png" align="center" width="100%" height="100%" />
-    <figcaption>Unix skalprogrammet <i>Bash</i> redo att tolka textkommandon i terminalemulatorn <i>XTerm(297)</i>.</figcaption>
-</figure>
+![Unix skalprogrammet "Bash" redo att tolka textkommandon i terminalemulatorn Konsole (2.13.2).](.image/konsole_2.13.2_capture_terminal.png)
+> Unix skalprogrammet *Bash* redo att tolka textkommandon i terminalemulatorn *Konsole* (2.13.2).
+
+![Unix skalprogrammet "Bash" redo att tolka textkommandon i terminalemulatorn XTerm(297).](.image/xterm_297_capture_terminal.png)
+> Unix skalprogrammet *Bash* redo att tolka textkommandon i terminalemulatorn *XTerm(297)*.
 
 All interaktion sker vanligtvis sekventiellt, det vill säga, varje anrop bearbetas innan nästa anrop, eller efter ett svar från programmet. Dessa anrop kan kombineras i mer avancerade flöden genom di­ver­se metoder, mest utmärkande i Unix/Linux är användandet av vertikalled (`pipes`), vilket är emel­l­er­tid en funktion av tolkningsprogrammet och inte programmets gränssnitt.
 
-<figure>
-<img title="example"
-     alt='Ett enkelt exempel där Firefox anropas för exekvering med argumentet att öppna Riksarkivets webbzon. Jfr anropa funktionen för att besöka en adress i ett GUI.'
-     src=".image/konsole_2.13.2_capture_firefox_url.png" align="center" width="100%" height="100%" />
-    <figcaption>Ett enkelt exempel där programmet webbläsaren <i>Firefox<i> anropas för exekvering med argumentet att öppna Riksarkivets webbzon. Jfr anrop av samma funktionalitet för att besöka en adress i ett [GUI](gui).</figcaption>
-</figure>
+![Ett enkelt exempel där Firefox anropas för exekvering med argumentet att öppna Riksarkivets webbzon. Jfr anropa funktionen för att besöka en adress i ett GUI.](.image/konsole_2.13.2_capture_firefox_url.png)
+> Ett enkelt exempel där programmet webbläsaren *Firefox* anropas för exekvering med argumentet att öppna Riksarkivets webbzon. Jfr anrop av samma funktionalitet för att besöka en adress i ett [GUI](gui).
