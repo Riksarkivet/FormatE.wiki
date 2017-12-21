@@ -26,5 +26,5 @@ Det finns inget som hindrar att ett program tillämpar en mer interaktiv session
 ![Exempel på en interaktiv session där pro­g­ram­met, GnuPG, stegvis efterfråga infor­ma­ti­on och val av in­ställ­nin­g­ar.](.image/konsole_2.13.2_capture_gnupg_interactive_session_wizard.png)
 > Exempel på en interaktiv session där pro­g­ram­met, GnuPG, stegvis efterfråga infor­ma­ti­on och val av in­ställ­nin­g­ar.
 
-![Exempel på en interaktiv session som liknar en sedvanlig kommandotolk men särskilt anpassat för prog­rammet i fråga, i det här fallet Python, vilket under­lät­t­ar interak­tio­n­en med programmet.](.image/konsole_2.13.2_capture_python_interactive_session_cli.png)
-> Exempel på en interaktiv session som liknar en sedvanlig kommandotolk men särskilt anpassat för prog­rammet i fråga, i det här fallet Python, vilket under­lät­t­ar interak­tio­n­en med programmet.
+![Exempel på en interaktiv session som "liknar en sedvanlig kommandotolk" men särskilt anpassat för prog­rammet i fråga, i det här fallet Python, vilket under­lät­t­ar interak­tio­n­en med programmet.](.image/konsole_2.13.2_capture_python_interactive_session_cli.png)
+> Exempel på en interaktiv session som "liknar en sedvanlig kommandotolk" men särskilt anpassat för prog­rammet i fråga, i det här fallet Python, vilket under­lät­t­ar interak­tio­n­en med programmet.
