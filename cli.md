@@ -30,7 +30,11 @@ Det finns inget som hindrar att ett program tillämpar en mer interaktiv session
 > Exempel på en interaktiv session som "liknar en sedvanlig kommandotolk" men särskilt anpassat för prog­rammet i fråga, i det här fallet Python, vilket under­lät­t­ar interak­tio­n­en med programmet.
 
 # Kombinerade gränssnitt
-En CLI kan återge grafiska symboler eller ikoner i en ter­mi­nal-emulator. Beroende på metod och omfattning kan gränssnittet angränsa eller helt övergå till att uppfattas som en [GUI](gui) eller [TUI](tui).
+En CLI kan återge grafiska symboler eller ikoner i en ter­mi­nal-emulator. Beroende på metod och omfattning kan gränssnittet angränsa eller helt övergå till att uppfattas som en [GUI](gui) eller [TUI](tui). En [interaktiv session](#interaktiv-session) kan exempelvis acceptera indata från mus eller annan pekdon, vilket kan medföra att gränssnittet betraktas mer som ett [TUI](tui).
 
-En [interaktiv session](#interaktiv-session) kan exempelvis acceptera indata från mus eller annan pekdon, vilket kan medföra att gränssnittet betraktas mer som ett [TUI](tui).
+![TermKit var ett projekt som tog fram ett pro­to­typ för en ny typ av terminal emulator. Projektet ver­kar vara nerlagt.](.image/termkit_download.png)
+> Projektet [TermKit](http://github.com/unconed/TermKit) arbetade med att ta fram en pro­to­typ för en ny typ av terminal-emulator. Projektet ver­kar vara nerlagt; [projektledaren Steven Wittens berättar på reddit bakgrunden till projektets avtagande (~2012)](http://reddit.com/r/programming/comments/137kd9/18_months_ago_termkit_a_nextgeneration_terminal/c71iiec).
+
+!["Xiki" är ett annat exempel på ett projekt som försöker ta fram en ny typ av terminal emulator.](.image/xiki_download.png)
+> "Projektet [Xiki](http://xiki.org) är ett annat exempel på ett försök att ta fram en ny typ av terminal-emulator.
 
