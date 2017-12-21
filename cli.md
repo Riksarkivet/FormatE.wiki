@@ -38,3 +38,5 @@ En CLI kan återge grafiska symboler eller ikoner i en ter­mi­nal-emulator. Be
 !["Xiki" är ett annat exempel på ett projekt som försöker ta fram en ny typ av terminal emulator.](.image/xiki_download.png)
 > "Projektet [Xiki](http://xiki.org) är ett annat exempel på ett försök att ta fram en ny typ av terminal-emulator.
 
+![Programmet "Terminology", under projektet "En­light­e­n­ment", är en terminal emulator som utnyttjar "Li­n­ux fra­me­buffer".](.image/terminology_download.png)
+> Programmet [Terminology](http://www.enlightenment.org/about-terminology), framtaget under projektet [En­light­e­n­ment](https://www.enlightenment.org/), är en terminal-emulator som utnyttjar [Li­n­ux fra­me­buffer](http://en.wikipedia.org/wiki/Linux_framebuffer).
