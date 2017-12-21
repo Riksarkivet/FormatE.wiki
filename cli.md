@@ -8,13 +8,13 @@ Ett kommandotolksgränssnitt är en metod för att anropa ett pro­g­ram med te
 <figure>
 <img title="example"
      alt='Unix skalprogrammet "Bash" redo att tolka textkommandon i terminalemulatorn Konsole (2.13.2).'
-     src="../blob/master/.wiki/konsole_2.13.2_capture_terminal.png" align="center" width="100%" height="100%" />
+     src=".image/konsole_2.13.2_capture_terminal.png" align="center" width="100%" height="100%" />
     <figcaption>Unix skalprogrammet <i>Bash</i> redo att tolka textkommandon i terminalemulatorn <i>Konsole</i> (2.13.2).</figcaption>
 </figure>
 <figure>
 <img title="example"
      alt='Unix skalprogrammet "Bash" redo att tolka textkommandon i terminalemulatorn XTerm(297).'
-     src="../blob/master/.wiki/xterm_297_capture_terminal.png" align="center" width="100%" height="100%" />
+     src=".image/xterm_297_capture_terminal.png" align="center" width="100%" height="100%" />
     <figcaption>Unix skalprogrammet <i>Bash</i> redo att tolka textkommandon i terminalemulatorn <i>XTerm(297)</i>.</figcaption>
 </figure>
 All interaktion sker vanligtvis sekventiellt, det vill säga, varje anrop bearbetas innan nästa anrop, eller efter ett svar från programmet. Dessa anrop kan kombineras i mer avancerade flöden genom di­ver­se metoder, mest utmärkande i Unix/Linux är användandet av vertikalled (`pipes`), vilket är emel­l­er­tid en funktion av tolkningsprogrammet och inte programmets gränssnitt.
