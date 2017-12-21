@@ -16,7 +16,7 @@ All interaktion sker vanligtvis sekventiellt, det vill säga, varje anrop bearbe
 ![Ett enkelt exempel där Firefox anropas för exekvering med ett argument att öppna Riksarkivets webbzon. Jfr anropa funktionen för att besöka en adress i ett GUI.](.image/konsole_2.13.2_capture_firefox_url.png)
 > Ett enkelt exempel där programmet webbläsaren *Firefox* anropas för exekvering med ett *argument* att öppna Riksarkivets webbzon. Jfr anrop av samma funktionalitet för att besöka en adress i ett [GUI](gui).
 
-## Interaktiv session
+# Interaktiv session
 Det finns inget som hindrar att ett program tillämpar en mer interaktiv session, såsom alternativa val, eller en särskild "kommandotolk" för ett specifikt program.
 
 > Mendel Cooper, Advanced Bash-Scripting Guide, a. 36.1. Interactive and non-interactive shells and scripts, 20140310, tldp.org/LDP/abs/html/intandnonint.html (20160830).
@@ -29,7 +29,7 @@ Det finns inget som hindrar att ett program tillämpar en mer interaktiv session
 ![Exempel på en interaktiv session som "liknar en sedvanlig kommandotolk" men särskilt anpassat för prog­rammet i fråga, i det här fallet Python, vilket under­lät­t­ar interak­tio­n­en med programmet.](.image/konsole_2.13.2_capture_python_interactive_session_cli.png)
 > Exempel på en interaktiv session som "liknar en sedvanlig kommandotolk" men särskilt anpassat för prog­rammet i fråga, i det här fallet Python, vilket under­lät­t­ar interak­tio­n­en med programmet.
 
-## Kombinerade gränssnitt
+# Kombinerade gränssnitt
 En CLI kan återge grafiska symboler eller ikoner i en ter­mi­nal emulator. Beroende på metod och omfattning kan gränssnittet angränsa eller övergå till att uppfattas som en [GUI](gui) eller [TUI](tui).
 
 En [interaktiv session](#interaktiv-session) kan exempelvis acceptera indata från mus eller annan pekdon, vilket kan medföra att gränssnittet betraktas mer som ett [TUI](tui).
