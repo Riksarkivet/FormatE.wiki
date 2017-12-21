@@ -21,10 +21,10 @@ Det finns inget som hindrar att ett program tillämpar en mer interaktiv session
 
 > Mendel Cooper, Advanced Bash-Scripting Guide, a. 36.1. Interactive and non-interactive shells and scripts, 20140310, tldp.org/LDP/abs/html/intandnonint.html (20160830).
 
-> Se exempelvis docs.python.org/3/tutorial/interpreter.html, dev.mysql.com/doc/refman/5.7/en/mysql.html (20160830).
+> Se exempelvis http://docs.python.org/3/tutorial/interpreter.html, http://dev.mysql.com/doc/refman/5.7/en/mysql.html (20160830).
 
-![Exempel på en interaktiv session där pro­g­ram­met, GnuPG, stegvis efterfråga infor­ma­ti­on och val av in­ställ­nin­g­ar.](.image/konsole_2.13.2_capture_gnupg_interactive_session_wizard.png)
-> Exempel på en interaktiv session där pro­g­ram­met, GnuPG, stegvis efterfråga infor­ma­ti­on och val av in­ställ­nin­g­ar.
+![Exempel på en interaktiv session där pro­g­ram­met, GnuPG, stegvis efterfrågar infor­ma­ti­on och val av in­ställ­nin­g­ar.](.image/konsole_2.13.2_capture_gnupg_interactive_session_wizard.png)
+> Exempel på en interaktiv session där pro­g­ram­met, GnuPG, stegvis efterfrågar infor­ma­ti­on och val av in­ställ­nin­g­ar.
 
 ![Exempel på en interaktiv session som "liknar en sedvanlig kommandotolk" men särskilt anpassat för prog­rammet i fråga, i det här fallet Python, vilket under­lät­t­ar interak­tio­n­en med programmet.](.image/konsole_2.13.2_capture_python_interactive_session_cli.png)
 > Exempel på en interaktiv session som "liknar en sedvanlig kommandotolk" men särskilt anpassat för prog­rammet i fråga, i det här fallet Python, vilket under­lät­t­ar interak­tio­n­en med programmet.
