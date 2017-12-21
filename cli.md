@@ -30,7 +30,7 @@ Det finns inget som hindrar att ett program tillämpar en mer interaktiv session
 > Exempel på en interaktiv session som "liknar en sedvanlig kommandotolk" men särskilt anpassat för prog­rammet i fråga, i det här fallet Python, vilket under­lät­t­ar interak­tio­n­en med programmet.
 
 # Kombinerade gränssnitt
-En CLI kan återge grafiska symboler eller ikoner i en ter­mi­nal emulator. Beroende på metod och omfattning kan gränssnittet angränsa eller övergå till att uppfattas som en [GUI](gui) eller [TUI](tui).
+En CLI kan återge grafiska symboler eller ikoner i en ter­mi­nal-emulator. Beroende på metod och omfattning kan gränssnittet angränsa eller helt övergå till att uppfattas som en [GUI](gui) eller [TUI](tui).
 
 En [interaktiv session](#interaktiv-session) kan exempelvis acceptera indata från mus eller annan pekdon, vilket kan medföra att gränssnittet betraktas mer som ett [TUI](tui).
 
