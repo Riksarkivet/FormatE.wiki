@@ -22,7 +22,7 @@
 | [elektronisk stämpel](eIDAS#elektronisk-stämpel) | | [eIDAS](eIDAS) | electronic seal
 | [elektronisk tidsstämpel](eIDAS#elektronisk-tidsstämpel) | | [eIDAS](eIDAS) | electronic time stamp
 | [elektronisk underskrift](eIDAS#elektronisk-underskrift) | [elektronisk signatur](eIDAS#elektronisk-signatur) | [eIDAS](eIDAS) | electronic signature
-| [elektronisk underskrift](eIDAS#historik-1) | avan­cer­a­d elektronisk signa­tur | Svensk rätt fram tills [eIDAS](#eIDAS)
+| [elektronisk underskrift](eIDAS#historik-1) | avan­cer­a­d elektronisk signa­tur | Svensk rätt fram tills [eIDAS](eIDAS)
 | [kommandotolksgränssnitt](cli) | [CLI](cli), [CUI](cli)  | användargränssnitt, API | Command-Line Interface, Command-line Language Interpreter
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
