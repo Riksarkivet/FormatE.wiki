@@ -1,6 +1,6 @@
-Notera att tabellen nedan endast avser att illustrera relationen mellan tekniska åtgärder och vissa rättsliga begrepp. Frågor såsom rättsverkan har inte tagits i hänsyn, exempelvis, om syftet är att en handling ska ha rättsverkan motsvarande en underskrift på papper så kan endast en [[eIDAS#elektronisk-underskrift|elektronisk underskrift]] uppfylla kravet enligt gällande rätt.
+Notera att tabellen nedan endast avser att illustrera relationen mellan tekniska metoder och vissa rättsliga begrepp. Frågor såsom rättsverkan har inte tagits i hänsyn, exempelvis, om syftet är att en handling ska ha rättsverkan motsvarande en underskrift på papper så kan endast en [[eIDAS#elektronisk-underskrift|elektronisk underskrift]] uppfylla kravet enligt gällande rätt.
 {|
-!led!!Vad är syftet?!!teknisk åtgärd!!rättsligt begrepp
+!led!!Vad är syftet?!!teknisk metod!!rättsligt begrepp
 |-
 | 1
 | Visa vem som är utställaren.
