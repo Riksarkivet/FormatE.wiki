@@ -31,7 +31,7 @@
 | [HLI](Hli) | [HTTP](http)-baserat länkgränssnitt | [API](api) | HTTP Line/Link Interface
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
-| [programgränssnitt] | | gränssnitt | program interface
+| [programgränssnitt](programgränssnitt) | | gränssnitt | program interface
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
 | [TSA](PKI#tidstämpelsauktoritet) | | [PKI](PKI) | Time-Stamping Authority
 | [TUI](tui) | Text-baserat användargränssnitt | [UI](ui) | Text-based User Interface
