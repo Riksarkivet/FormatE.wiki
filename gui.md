@@ -1,0 +1,2 @@
+# Grafiskt användargränssnitt
+Ett grafiskt användargränssnitt (GUI) är en metod för att anropa ett program, och dess funktioner, främst genom någon form av pekdon såsom mus, penna eller finger, vilket kompletteras med andra inmatningsenheter såsom tangentbord för inmatning av information och stöd för kortkommandon. Programmets funktioner och parametrar representeras och struktureras vanligtvis grafiskt genom exempelvis symboler och/eller ikoner.
