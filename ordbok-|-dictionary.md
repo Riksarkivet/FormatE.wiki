@@ -26,12 +26,13 @@
 | [elektronisk underskrift](eIDAS#elektronisk-underskrift) | [elektronisk signatur](eIDAS#elektronisk-signatur) | [eIDAS](eIDAS) | electronic signature
 | [elektronisk underskrift](eIDAS#historik-1) | avan­cer­a­d elektronisk signa­tur | Svensk rätt fram tills [eIDAS](eIDAS)
 | [kommandotolksgränssnitt](cli) | [CLI](cli), [CUI](cli)  | [API](api), [UI](ui) | Command-Line Interface, Command-line Language Interpreter
-| [gränssnitt](gränssnitt) | | [program](program) | interface
+| [gränssnitt](gränssnitt) | | | interface
 | [GUI](gui) | Grafiska gränssnitt | [UI](ui) | Graphical user Interface
 | [hashvärde](hashvärde) | kondensat | | digests, hash, hash value, hash code
 | [HLI](Hli) | [HTTP](http)-baserat länkgränssnitt | [API](api) | HTTP Line/Link Interface
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
+| [program](program) | applikation | | application, [program](program)
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
 | [TSA](PKI#tidstämpelsauktoritet) | | [PKI](PKI) | Time-Stamping Authority
 | [TUI](tui) | Text-baserat användargränssnitt | [UI](ui) | Text-based User Interface
