@@ -6,7 +6,7 @@
 | [applikationsprogrammeringsgränssnitt](gränssnitt) | utvecklargränssnitt | | API (Application Programming Interface) 
 | [ASiC](eIDAS#ASiC) | | [eIDAS](eIDAS) | Associated Signature Containers
 | [autentisering](eIDAS#autentisering) |  | [eIDAS](eIDAS) | authentication
-| [användargränssnitt](gränssnitt) | | | UI (User Interface) 
+| [användargränssnitt](gränssnitt) | | | [UI](ui) (User Interface) 
 | [CARL](PKI#förteckning-över-återkallade-certifieringsutfärdare) | | [PKI](PKI) | Certifi­ca­te Authority Revocation List
 | [CLI](cli) | [kommandotolksgränssnitt](cli), [CUI](cli)  | användargränssnitt, API, utvecklargränssnitt | Command-Line Interface, Command-line Language Interpreter
 | [CPS](PKI#certifieringsförfarande) | | [PKI](PKI) | Certification Practice Statement
@@ -27,6 +27,7 @@
 | [elektronisk underskrift](eIDAS#elektronisk-underskrift) | [elektronisk signatur](eIDAS#elektronisk-signatur) | [eIDAS](eIDAS) | electronic signature
 | [elektronisk underskrift](eIDAS#historik-1) | avan­cer­a­d elektronisk signa­tur | Svensk rätt fram tills [eIDAS](eIDAS)
 | [kommandotolksgränssnitt](cli) | [CLI](cli), [CUI](cli)  | användargränssnitt, API, utvecklargränssnitt | Command-Line Interface, Command-line Language Interpreter
+| [GUI](gui) | | [användargränssnitt](gränssnitt), [UI](ui) | Graphical user Interface
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
