@@ -12,7 +12,6 @@
 | [CPS](PKI#certifieringsförfarande) | | [PKI](PKI) | Certification Practice Statement
 | [CRL](PKI#förteckning-över-återkallade-certifikat) | | [PKI](PKI) | Certificate Revo­ca­tion List
 | [filändelse](datafil#filändelse) | filsuffix  | filsystem | file extension
-| [hashvärde](hashvärde) | kondensat | | digests, hash, hash value, hash code
 | [CUI](cli) | [CLI](cli) | [UI](ui) | Command-line User Interface, Console User Interface, Character User Interface
 | [CAdES](eIDAS#cades) | | [eIDAS](eIDAS) | CMS Adv­an­ced Electronic Signature
 | [digital] certifikat | | [PKI](PKI),  [PGP](PGP) | certificate
@@ -28,6 +27,7 @@
 | [elektronisk underskrift](eIDAS#historik-1) | avan­cer­a­d elektronisk signa­tur | Svensk rätt fram tills [eIDAS](eIDAS)
 | [kommandotolksgränssnitt](cli) | [CLI](cli), [CUI](cli)  | [API](api), [UI](ui) | Command-Line Interface, Command-line Language Interpreter
 | [GUI](gui) | Grafiska gränssnitt | [UI](ui) | Graphical user Interface
+| [hashvärde](hashvärde) | kondensat | | digests, hash, hash value, hash code
 | [HLI](Hli) | [HTTP](http)-baserat länkgränssnitt | [API](api) | HTTP Line/Link Interface
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
