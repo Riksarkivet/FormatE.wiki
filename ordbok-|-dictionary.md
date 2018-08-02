@@ -32,5 +32,9 @@
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
 | [TSA](PKI#tidstämpelsauktoritet) | | [PKI](PKI) | Time-Stamping Authority
+| [TUI](tui) | Text-baserat användargränssnitt | [UI](ui) | Text-based User Interface
 | [utvecklargränssnitt](gränssnitt) | [API](api) | gränssnitt | developer interface 
+| [VUI](vui) | Audiell användargränssnitt | [UI](ui) | Voice-User Interface
+| [WLI](wli) | | [API](api) | Web Line/Link Interface
+| [WUI](wui) | | [GUI](gui) | Web-based User Interface
 | [XAdES](eIDAS#xades) | | [eIDAS](eIDAS) | XML Adv­an­ced Electronic Signature
