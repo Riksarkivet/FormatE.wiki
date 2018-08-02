@@ -3,7 +3,7 @@
 | [AA](PKI#attributauktoritet) | | [PKI](PKI) | Attribute Authority
 | Ankomststämpel | | Arkivrätt | 
 | [API](api) | applikationsprogrammeringsgränssnitt, utvecklargränssnitt | gränssnitt | API (Application Programming Interface)
-| [applikationsprogrammeringsgränssnitt](api) | utvecklargränssnitt | gränssnitt | API (Application Programming Interface) 
+| [applikationsprogrammeringsgränssnitt](api) | [API](api), utvecklargränssnitt | gränssnitt | API (Application Programming Interface) 
 | [ASiC](eIDAS#ASiC) | | [eIDAS](eIDAS) | Associated Signature Containers
 | [autentisering](eIDAS#autentisering) |  | [eIDAS](eIDAS) | authentication
 | [användargränssnitt](ui) | | gränssnitt | [UI](ui) (User Interface) 
