@@ -1,7 +1,8 @@
 # Inledning
+<img align="right" src="https://imgs.xkcd.com/comics/api.png" alt="Comic, 'API Documentation'">
+
 Ett applikationsprogrammeringsgränssnitt (API) är ett abstrakt uttryck för att integrera med ett program genom ett konkret gränssnitt. En omkastad bokstavlig beskrivning är att ett API är ett *gränssnitt* för att underlätta anrop, särskilt *programmatiskt*, till ett program – *applikationen*.
 
-![Comic, "API Documentation"](https://imgs.xkcd.com/comics/api.png)
 > Randall Munroe, [xkcd](https://xkcd.com/), [API](https://xkcd.com/1481/), ([Creative Commons Attribution-NonCommercial 2.5 License](https://creativecommons.org/licenses/by-nc/2.5/)).
 
 | Avseende | Beskrivning
