@@ -28,6 +28,7 @@
 | [elektronisk underskrift](eIDAS#historik-1) | avan­cer­a­d elektronisk signa­tur | Svensk rätt fram tills [eIDAS](eIDAS)
 | [kommandotolksgränssnitt](cli) | [CLI](cli), [CUI](cli)  | [API](api), [UI](ui) | Command-Line Interface, Command-line Language Interpreter
 | [GUI](gui) | Grafiska gränssnitt | [UI](ui) | Graphical user Interface
+| [HLI](Hli) | [HTTP](http)-baserat länkgränssnitt | [API](api) | HTTP Line/Link Interface
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
@@ -35,6 +36,5 @@
 | [TUI](tui) | Text-baserat användargränssnitt | [UI](ui) | Text-based User Interface
 | [utvecklargränssnitt](gränssnitt) | [API](api) | gränssnitt | developer interface 
 | [VUI](vui) | Audiell användargränssnitt | [UI](ui) | Voice-User Interface
-| [WLI](wli) | | [API](api) | Web Line/Link Interface
 | [WUI](wui) | Webb-baserat användargränssnitt | [GUI](gui) | Web-based User Interface
 | [XAdES](eIDAS#xades) | | [eIDAS](eIDAS) | XML Adv­an­ced Electronic Signature
