@@ -1,1 +1,6 @@
-# Inledning
+# Data
+# Format
+# Hårdvara
+# Operativsystem
+# Program
+
