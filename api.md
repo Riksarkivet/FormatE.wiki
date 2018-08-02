@@ -6,7 +6,7 @@ Ett applikationsprogrammeringsgränssnitt (API) är ett abstrakt uttryck för at
 
 | Avseende | Beskrivning
 | --- | -----------
-| Program | Kärnan är programmet, eller applikationen, som kan utföra en eller flera funktioner. För att aktivera dessa funktioner måste ett anrop skickas till programmet. Ett program kan exempelvis ha en funktion för att framställa ett format, vilket i ett grafiskt gränssnitt kan representeras genom ikonen för ”Spara som ...”, medan ett API kan definiera tillgång till funktionen genom anrop av funktionen "save_as()".
+| Program | Kärnan är programmet, eller applikationen, som kan utföra en eller flera funktioner. För att aktivera dessa funktioner måste ett anrop skickas till programmet. Ett program kan exempelvis ha en funktion för att framställa ett format, vilket i ett grafiskt gränssnitt kan representeras genom ikonen för ”Spara som ...”, medan ett API kan definiera tillgång till funktionen genom anrop av funktionen `save_as()`.
 | Gränssnitt | Det kan finnas en eller flera metoder för att anropa funktionen eller funktionerna. Dessa metoder är det konkreta gränssnittet till funktionen eller funktionerna, det vill säga, hur anropet kommuniceras till programmet, eller vad programmet "lyssnar efter". Gränssnittet kan exempelvis vara [CLI](cli), [HTTP(S)](http), JNI, IPC, SO.
 | Programmatiskt | Anrop till gränssnittet sker vanligtvis programmatiskt, det vill säga, i kod vid programmeringen i ett programmeringsspråk. Ett API kan emellertid ta form genom olika teknologier, vilket innebär att ett anrop inte nödvändigtvis behöver vara programmatiskt avseende kod och programmeringsspråk, ett exempel är [HLI](hli) där anrop sker genom URI, det vill säga, ”länkar”.
 
