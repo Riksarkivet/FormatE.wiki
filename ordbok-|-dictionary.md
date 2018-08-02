@@ -8,7 +8,7 @@
 | [autentisering](eIDAS#autentisering) |  | [eIDAS](eIDAS) | authentication
 | [användargränssnitt](ui) | | gränssnitt | [UI](ui) (User Interface) 
 | [CARL](PKI#förteckning-över-återkallade-certifieringsutfärdare) | | [PKI](PKI) | Certifi­ca­te Authority Revocation List
-| [CLI](cli) | [kommandotolksgränssnitt](cli), [CUI](cli)  | [API](api) | Command-Line Interface, Command-line Language Interpreter
+| [CLI](cli) | [kommandotolksgränssnitt](cli), [CUI](cli)  | [API](api), [UI](ui) | Command-Line Interface, Command-line Language Interpreter
 | [CPS](PKI#certifieringsförfarande) | | [PKI](PKI) | Certification Practice Statement
 | [CRL](PKI#förteckning-över-återkallade-certifikat) | | [PKI](PKI) | Certificate Revo­ca­tion List
 | [filändelse](datafil#filändelse) | filsuffix  | filsystem | file extension
@@ -26,11 +26,11 @@
 | [elektronisk tidsstämpel](eIDAS#elektronisk-tidsstämpel) | | [eIDAS](eIDAS) | electronic time stamp
 | [elektronisk underskrift](eIDAS#elektronisk-underskrift) | [elektronisk signatur](eIDAS#elektronisk-signatur) | [eIDAS](eIDAS) | electronic signature
 | [elektronisk underskrift](eIDAS#historik-1) | avan­cer­a­d elektronisk signa­tur | Svensk rätt fram tills [eIDAS](eIDAS)
-| [kommandotolksgränssnitt](cli) | [CLI](cli), [CUI](cli)  | användargränssnitt, API, utvecklargränssnitt | Command-Line Interface, Command-line Language Interpreter
-| [GUI](gui) | | [UI](ui) | Graphical user Interface
+| [kommandotolksgränssnitt](cli) | [CLI](cli), [CUI](cli)  | [API](api), [UI](ui) | Command-Line Interface, Command-line Language Interpreter
+| [GUI](gui) | Grafiska gränssnitt | [UI](ui) | Graphical user Interface
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
 | [TSA](PKI#tidstämpelsauktoritet) | | [PKI](PKI) | Time-Stamping Authority
-| [utvecklargränssnitt](gränssnitt) | [API](api) | | developer interface 
+| [utvecklargränssnitt](gränssnitt) | [API](api) | gränssnitt | developer interface 
 | [XAdES](eIDAS#xades) | | [eIDAS](eIDAS) | XML Adv­an­ced Electronic Signature
