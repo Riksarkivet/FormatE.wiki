@@ -36,5 +36,5 @@
 | [utvecklargränssnitt](gränssnitt) | [API](api) | gränssnitt | developer interface 
 | [VUI](vui) | Audiell användargränssnitt | [UI](ui) | Voice-User Interface
 | [WLI](wli) | | [API](api) | Web Line/Link Interface
-| [WUI](wui) | | [GUI](gui) | Web-based User Interface
+| [WUI](wui) | Webb-baserat användargränssnitt | [GUI](gui) | Web-based User Interface
 | [XAdES](eIDAS#xades) | | [eIDAS](eIDAS) | XML Adv­an­ced Electronic Signature
