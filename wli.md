@@ -1,0 +1,2 @@
+# Inledning
+En webb-baserat länkgränssnitt (WLI) är inte ett etablerat uttryck, men har införts här för att betona betydelsen av logiska länkar till [URI](uri) som en metod för att anropa funktioner över Internet, bland annat i syfte för att hämta data från en tjänst eller exekvera en tjänst. Uttrycket är ämnad att korrespondera mot [CLI](cli), och stå i kontrast med [WUI](wui) och [GUI](gui).
