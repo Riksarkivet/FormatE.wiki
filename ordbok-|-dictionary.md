@@ -2,11 +2,11 @@
 | ------------------------------ | ------- | ---------| --------
 | [AA](PKI#attributauktoritet) | | [PKI](PKI) | Attribute Authority
 | Ankomststämpel | | Arkivrätt | 
-| [API](api) | applikationsprogrammeringsgränssnitt, utvecklargränssnitt | programgränssnitt | Application Programming Interface
-| [applikationsprogrammeringsgränssnitt](api) | [API](api), utvecklargränssnitt | programgränssnitt | [API](api)
+| [API](api) | applikationsprogrammeringsgränssnitt, utvecklargränssnitt | gränssnitt| Application Programming Interface
+| [applikationsprogrammeringsgränssnitt](api) | [API](api), utvecklargränssnitt | gränssnitt | [API](api)
 | [ASiC](eIDAS#ASiC) | | [eIDAS](eIDAS) | Associated Signature Containers
 | [autentisering](eIDAS#autentisering) |  | [eIDAS](eIDAS) | authentication
-| [användargränssnitt](ui) | [UI](ui) | programgränssnitt | User Interface
+| [användargränssnitt](ui) | [UI](ui) | gränssnitt | User Interface
 | [CARL](PKI#förteckning-över-återkallade-certifieringsutfärdare) | | [PKI](PKI) | Certifi­ca­te Authority Revocation List
 | [CLI](cli) | [kommandotolksgränssnitt](cli), [CUI](cli)  | [API](api), [UI](ui) | Command-Line Interface, Command-line Language Interpreter
 | [CPS](PKI#certifieringsförfarande) | | [PKI](PKI) | Certification Practice Statement
@@ -31,11 +31,10 @@
 | [HLI](Hli) | [HTTP](http)-baserat länkgränssnitt | [API](api) | HTTP Line/Link Interface
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
-| [programgränssnitt](programgränssnitt) | | gränssnitt | program interface
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
 | [TSA](PKI#tidstämpelsauktoritet) | | [PKI](PKI) | Time-Stamping Authority
 | [TUI](tui) | Text-baserat användargränssnitt | [UI](ui) | Text-based User Interface
-| [utvecklargränssnitt](gränssnitt) | [API](api) | programgränssnitt | developer interface 
+| [utvecklargränssnitt](api) | [API](api) | gränssnitt | developer interface 
 | [VUI](vui) | Audiellt användargränssnitt | [UI](ui) | Voice-User Interface
 | [WUI](wui) | Webb-baserat användargränssnitt | [GUI](gui) | Web-based User Interface
 | [XAdES](eIDAS#xades) | | [eIDAS](eIDAS) | XML Adv­an­ced Electronic Signature
