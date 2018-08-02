@@ -2,8 +2,8 @@
 | ------------------------------ | ------- | ---------| --------
 | [AA](PKI#attributauktoritet) | | [PKI](PKI) | Attribute Authority
 | Ankomststämpel | | Arkivrätt | 
-| [API](api) | applikationsprogrammeringsgränssnitt, utvecklargränssnitt | gränssnitt| Application Programming Interface
-| [applikationsprogrammeringsgränssnitt](api) | [API](api), utvecklargränssnitt | gränssnitt | [API](api)
+| [API](api) | applikationsprogrammeringsgränssnitt, utvecklargränssnitt | [gränssnitt](gränssnitt) | Application Programming Interface
+| [applikationsprogrammeringsgränssnitt](api) | [API](api), utvecklargränssnitt | [gränssnitt](gränssnitt) | [API](api)
 | [ASiC](eIDAS#ASiC) | | [eIDAS](eIDAS) | Associated Signature Containers
 | [autentisering](eIDAS#autentisering) |  | [eIDAS](eIDAS) | authentication
 | [användargränssnitt](ui) | [UI](ui) | gränssnitt | User Interface
@@ -26,6 +26,7 @@
 | [elektronisk underskrift](eIDAS#elektronisk-underskrift) | [elektronisk signatur](eIDAS#elektronisk-signatur) | [eIDAS](eIDAS) | electronic signature
 | [elektronisk underskrift](eIDAS#historik-1) | avan­cer­a­d elektronisk signa­tur | Svensk rätt fram tills [eIDAS](eIDAS)
 | [kommandotolksgränssnitt](cli) | [CLI](cli), [CUI](cli)  | [API](api), [UI](ui) | Command-Line Interface, Command-line Language Interpreter
+| [gränssnitt](gränssnitt) | | [program](program) | interface
 | [GUI](gui) | Grafiska gränssnitt | [UI](ui) | Graphical user Interface
 | [hashvärde](hashvärde) | kondensat | | digests, hash, hash value, hash code
 | [HLI](Hli) | [HTTP](http)-baserat länkgränssnitt | [API](api) | HTTP Line/Link Interface
