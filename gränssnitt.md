@@ -11,4 +11,4 @@ Ett program kan ha ett eller flera gränssnitt. Vanligt förekommande är exempe
 
 En användare kan använda gränssnittet för avsett syfte eller helt andra syften. Användarens *kunskaper och kreativa förutsättningar* sätter alltså den yttersta gränsen för vad som kan åstadkommas med programmets gränssnitt.
 
-Gränssnittet till programmet är [operativsystemet](#operativsystem).
+Gränssnittet till ett program är *andra program*, och ytterst de program som tillsammans utgör [operativsystemet](#operativsystem). Ett program kan exempelvis definiera ett [CLI](cli) men åtkomst till det gränssnittet sker vanligtvis genom ett annat gränssnitt, såsom en terminalemulator tillsammans med ett kommandotolksspråk, men kan även anropas direkt i en egen process från ett annat programmeringsspråk. För program som definierar ett [GUI](gui) är renderingen av gränssnittet beroende av exempelvis ett "fönstersystem".
