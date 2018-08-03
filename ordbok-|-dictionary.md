@@ -36,7 +36,7 @@
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
 | [TSA](PKI#tidstämpelsauktoritet) | | [PKI](PKI) | Time-Stamping Authority
 | [TUI](tui) | Text-baserat användargränssnitt | [UI](ui) | Text-based User Interface
-| [utvecklargränssnitt](api) | [API](api) | gränssnitt | developer interface 
+| [utvecklargränssnitt](api) | [API](api) | [gränssnitt](gränssnitt) | developer interface 
 | [VUI](vui) | Audiellt användargränssnitt | [UI](ui) | Voice-User Interface
 | [WUI](wui) | Webb-baserat användargränssnitt | [GUI](gui) | Web-based User Interface
 | [XAdES](eIDAS#xades) | | [eIDAS](eIDAS) | XML Adv­an­ced Electronic Signature
