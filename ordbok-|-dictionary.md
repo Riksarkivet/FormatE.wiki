@@ -6,7 +6,7 @@
 | [applikationsprogrammeringsgränssnitt](api) | [API](api), utvecklargränssnitt | [gränssnitt](gränssnitt) | [API](api)
 | [ASiC](eIDAS#ASiC) | | [eIDAS](eIDAS) | Associated Signature Containers
 | [autentisering](eIDAS#autentisering) |  | [eIDAS](eIDAS) | authentication
-| [användargränssnitt](ui) | [UI](ui) | gränssnitt | User Interface
+| [användargränssnitt](ui) | [UI](ui) | [gränssnitt](gränssnitt) | User Interface
 | [CARL](PKI#förteckning-över-återkallade-certifieringsutfärdare) | | [PKI](PKI) | Certifi­ca­te Authority Revocation List
 | [CLI](cli) | [kommandotolksgränssnitt](cli), [CUI](cli)  | [API](api), [UI](ui) | Command-Line Interface, Command-line Language Interpreter
 | [CPS](PKI#certifieringsförfarande) | | [PKI](PKI) | Certification Practice Statement
