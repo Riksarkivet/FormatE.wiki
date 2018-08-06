@@ -1,4 +1,7 @@
 # Inledning
 Ett grafiskt användargränssnitt (GUI) är en metod för att anropa ett program, och dess funktioner, främst genom någon form av pekdon såsom mus, penna eller finger, vilket kompletteras med andra inmatningsenheter såsom tangentbord för inmatning av information och stöd för kortkommandon. Programmets funktioner och parametrar representeras och struktureras vanligtvis grafiskt genom exempelvis symboler och/eller ikoner.
 
+![Ett enkelt exempel där Firefox (<v57), som redan har exekverats, har en särskild grafisk disposition för att an­ro­p­a funktionen för att hämta en webbplats.](.image/firefox_<57_locationbar.png)
+> Ett enkelt exempel där Firefox (<v57), som redan har exekverats, har en särskild grafisk disposition för att an­ro­p­a funktionen för att hämta en webbplats. Jfr anrop av samma funktionalitet för att besöka en adress i ett [CLI](cli).
+
 Grafiska gränssnitt tar form utifrån ett underliggande ramverk. Extremt förenklat, ett program definierar sitt grafiska gränssnitt mot ramverkets [API](api) som renderar programmets grafiska gränssnitt vid exekvering. Vissa ramverk är bundna till ett plattform. Microsofts integrerade lösning för att definiera och rendera GUI är knutet till Windows,  medan andra ramverk kan installeras på såväl Microsoft som UNIX -baserade system såsom Linux och Apple OS X. Linux -baserade program har ett antal alternativ, såsom GTK+ och Qt, vilka renderas i X11 tillsammans med en X Windows Manager eller en fullständig skrivbordsmiljö, såsom GNOME eller KDE. 
