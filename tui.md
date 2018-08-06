@@ -9,5 +9,5 @@ Ett text-baserat användargränssnitt (TUI) är en metod för att anropa ett pro
 ![nano (2.2.6), en texteditor, i terminalemulatorn Konsole (2.13.2).](.image/nano_2.2.6_example.png)
 > Texteditorn "nano" (2.2.6) i terminalemulatorn Konsole (2.13.2). Gränssnittet består av en nedre meny, samt ett antal andra funktioner, vilka aktiveras uteslutande genom kortkommandon. Rullning från mushjul flyttar in­mat­nings­markören upp och ner.
 
-![Resultatet av en konvertering av en rasterbild till text med libcaca (2.13.2) i terminalemulatorn Konsole (2.13.2).](.image/libcaca_riksarkivets_logo_png2utf8.png)
+![Resultatet av en konvertering av en rasterbild till text med libcaca (2.13.2) i terminalemulatorn Konsole (2.13.2).](.image/libcaca_riksarkivet_logo_png2utf8.png)
 > Samma teknik kan användas för att återge bilder och filmer i en terminalemu­lator. Riks­arki­v­ets logotyp konverterat fr­ån PNG till UTF-8 -teck­en med libcaca. Notera storleken på logotypen, genom att jäm­föra med terminalemulatorns övre meny, för att logotypen ska återges i en acceptabel kvalité.
