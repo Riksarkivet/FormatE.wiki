@@ -19,7 +19,7 @@ All interaktion sker vanligtvis sekventiellt, det vill säga, varje anrop bearbe
 # Interaktiv session
 Det finns inget som hindrar att ett program tillämpar en mer interaktiv session, såsom alternativa val, eller en särskild "kommandotolk" för ett specifikt program.
 
-> Mendel Cooper, Advanced Bash-Scripting Guide, a. 36.1. Interactive and non-interactive shells and scripts, 20140310, tldp.org/LDP/abs/html/intandnonint.html (20160830).
+> Mendel Cooper, Advanced Bash-Scripting Guide, a. 36.1. Interactive and non-interactive shells and scripts, 20140310, http://tldp.org/LDP/abs/html/intandnonint.html (20160830).
 
 > Se exempelvis http://docs.python.org/3/tutorial/interpreter.html, http://dev.mysql.com/doc/refman/5.7/en/mysql.html (20160830).
 
