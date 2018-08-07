@@ -2,6 +2,7 @@
 | ------------------------------ | ------- | ---------| --------
 | [AA](PKI#attributauktoritet) | | [PKI](PKI) | Attribute Authority
 | Ankomststämpel | | Arkivrätt | 
+| [ABI](abi) | | | Application binary interface
 | [API](api) | applikationsprogrammeringsgränssnitt, utvecklargränssnitt | [gränssnitt](gränssnitt) | Application Programming Interface
 | [applikationsprogrammeringsgränssnitt](api) | [API](api), utvecklargränssnitt | [gränssnitt](gränssnitt) | [API](api)
 | [ASiC](eIDAS#ASiC) | | [eIDAS](eIDAS) | Associated Signature Containers
@@ -19,6 +20,7 @@
 | [digital signatur](digital-signatur) | | | digital signature
 | digital stämpel | | | digital stamp
 | digital underskrift | | | Inte vanligt, om ens förekommande, i svenska källor.
+| [EABI](eabi) | | | Embedded [ABI](abi)
 | [elektronisk dokument](eIDAS#elektronisk-dokument) | | [eIDAS](eIDAS) | electronic document
 | [elektronisk signatur](eIDAS#elektronisk-signatur) | [elektronisk underskrift](eIDAS#elektronisk-underskrift) | [eIDAS](eIDAS)
 | [elektronisk stämpel](eIDAS#elektronisk-stämpel) | | [eIDAS](eIDAS) | electronic seal
