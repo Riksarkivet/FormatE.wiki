@@ -16,7 +16,7 @@
 | [CUI](cli) | [CLI](cli) | [UI](ui) | Command-line User Interface, Console User Interface, Character User Interface
 | [CAdES](eIDAS#cades) | | [eIDAS](eIDAS) | CMS Adv­an­ced Electronic Signature
 | [digital] certifikat | | [PKI](PKI),  [PGP](PGP) | certificate
-| [DPI](dpi) | punkter per tum | utskriftsupplösning | Dots Per Inch
+| [DPI](dpi) | punkter per tum | bildfångst ([PPI](ppi)), utskriftsupplösning | Dots Per Inch
 | [elektronisk] [certifikat](eIDAS#certifikat) | | [eIDAS](eIDAS) | certificate
 | [digital signatur](digital-signatur) | | | digital signature
 | digital stämpel | | | digital stamp
@@ -35,7 +35,7 @@
 | [HLI](Hli) | [HTTP](http)-baserat länkgränssnitt | [API](api) | HTTP Line/Link Interface
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
-| [PPI](ppi) | pixlar per tum | bildupplösning på utenhet | Pixels Per Inch
+| [PPI](ppi) | pixlar per tum | bildupplösning på inenhet eller utenhet | Pixels Per Inch
 | [program](program) | applikation | | application, [program](program)
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
 | [TSA](PKI#tidstämpelsauktoritet) | | [PKI](PKI) | Time-Stamping Authority
