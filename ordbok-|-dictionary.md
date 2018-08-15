@@ -9,13 +9,14 @@
 | [autentisering](eIDAS#autentisering) |  | [eIDAS](eIDAS) | authentication
 | [användargränssnitt](ui) | [UI](ui) | [gränssnitt](gränssnitt) | User Interface
 | [CARL](PKI#förteckning-över-återkallade-certifieringsutfärdare) | | [PKI](PKI) | Certifi­ca­te Authority Revocation List
-| [CLI](cli) | [kommandotolksgränssnitt](cli), [CUI](cli)  | [API](api), [UI](ui) | Command-Line Interface, Command-line Language Interpreter
+| [CLI](cli) | [CUI](cli), [kommandotolksgränssnitt](cli) | [API](api), [UI](ui) | Command-Line Interface, Command-line Language Interpreter
 | [CPS](PKI#certifieringsförfarande) | | [PKI](PKI) | Certification Practice Statement
 | [CRL](PKI#förteckning-över-återkallade-certifikat) | | [PKI](PKI) | Certificate Revo­ca­tion List
 | [filändelse](datafil#filändelse) | filsuffix  | filsystem | file extension
 | [CUI](cli) | [CLI](cli) | [UI](ui) | Command-line User Interface, Console User Interface, Character User Interface
 | [CAdES](eIDAS#cades) | | [eIDAS](eIDAS) | CMS Adv­an­ced Electronic Signature
 | [digital] certifikat | | [PKI](PKI),  [PGP](PGP) | certificate
+| [DPI](dpi) | punkter per tum | utskriftsupplösning | Dots Per Inch
 | [elektronisk] [certifikat](eIDAS#certifikat) | | [eIDAS](eIDAS) | certificate
 | [digital signatur](digital-signatur) | | | digital signature
 | digital stämpel | | | digital stamp
@@ -34,6 +35,7 @@
 | [HLI](Hli) | [HTTP](http)-baserat länkgränssnitt | [API](api) | HTTP Line/Link Interface
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
+| [PPI](ppi) | pixlar per tum | bildupplösning på utenhet | Pixels Per Inch
 | [program](program) | applikation | | application, [program](program)
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
 | [TSA](PKI#tidstämpelsauktoritet) | | [PKI](PKI) | Time-Stamping Authority
