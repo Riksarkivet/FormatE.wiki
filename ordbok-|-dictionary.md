@@ -33,11 +33,13 @@
 | [GUI](gui) | Grafiska gränssnitt | [UI](ui) | Graphical user Interface
 | [hashvärde](hashvärde) | kondensat | | digests, hash, hash value, hash code
 | [HLI](Hli) | [HTTP](http)-baserat länkgränssnitt | [API](api) | HTTP Line/Link Interface
+| [LPI](lpi) | linjer per tum | ritbord, utskrift | Lines Per Inch
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
-| [PPI](ppi) | pixlar per tum | bildupplösning på inenhet eller utenhet | Pixels Per Inch
+| [PPI](ppi) | pixlar per tum | bildupplösning från inenhet eller till utenhet | Pixels Per Inch
 | [program](program) | applikation | | application, [program](program)
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
+| [SPI](spi) | samplingar per tum | bildfångst ([PPI](ppi)) | Samples Per Inch
 | [TSA](PKI#tidstämpelsauktoritet) | | [PKI](PKI) | Time-Stamping Authority
 | [TUI](tui) | Text-baserat användargränssnitt | [UI](ui) | Text-based User Interface
 | [utvecklargränssnitt](api) | [API](api) | [gränssnitt](gränssnitt) | developer interface 
