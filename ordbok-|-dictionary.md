@@ -36,6 +36,7 @@
 | [LPI](lpi) | linjer per tum | ritbord, utskrift | Lines Per Inch
 | [OCSP](PKI#uppkopplat-certifikatstatusprotokoll) | | PKI | Online Certi­ficate Status Protocol
 | [PAdES](eIDAS#pades) | | [eIDAS](eIDAS) | PDF Adv­an­ced Electronic Signature
+| [pixel](pixel) | bildelement, bildpunkt, pel | bildsensor, grafisk stil, värde | pixel
 | [PPI](ppi) | pixlar per tum | bildupplösning från inenhet eller till utenhet | Pixels Per Inch
 | [program](program) | applikation | | application, [program](program)
 | [RA](PKI#registreringsauktoritet) | | [PKI](PKI) | Registration Authority 
